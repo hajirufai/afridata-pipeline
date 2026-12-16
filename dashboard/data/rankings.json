@@ -4,14 +4,14 @@
       "rank": 1,
       "country": "South Africa",
       "iso3": "ZAF",
-      "value": 401144998373.59,
+      "value": 420338283522.99,
       "year": 2024
     },
     {
       "rank": 2,
       "country": "Egypt",
       "iso3": "EGY",
-      "value": 389059910593.1,
+      "value": 389059911003.57,
       "year": 2024
     },
     {
@@ -32,14 +32,14 @@
       "rank": 5,
       "country": "Morocco",
       "iso3": "MAR",
-      "value": 160610994054.73,
+      "value": 162398355747.94,
       "year": 2024
     },
     {
       "rank": 6,
       "country": "Ethiopia",
       "iso3": "ETH",
-      "value": 149740297952.38,
+      "value": 149740297952.99,
       "year": 2024
     },
     {
@@ -53,7 +53,7 @@
       "rank": 8,
       "country": "Angola",
       "iso3": "AGO",
-      "value": 103080538044.06,
+      "value": 103080538044.04,
       "year": 2024
     },
     {
@@ -65,23 +65,23 @@
     },
     {
       "rank": 10,
+      "country": "Tanzania",
+      "iso3": "TZA",
+      "value": 84678219229.41,
+      "year": 2024
+    },
+    {
+      "rank": 11,
       "country": "Ghana",
       "iso3": "GHA",
       "value": 83288585604.03,
       "year": 2024
     },
     {
-      "rank": 11,
-      "country": "Tanzania",
-      "iso3": "TZA",
-      "value": 79235713444.98,
-      "year": 2024
-    },
-    {
       "rank": 12,
       "country": "Congo, Dem. Rep.",
       "iso3": "COD",
-      "value": 75716176105.07,
+      "value": 76724026273.99,
       "year": 2024
     },
     {
@@ -102,7 +102,7 @@
       "rank": 15,
       "country": "Tunisia",
       "iso3": "TUN",
-      "value": 51412122479.85,
+      "value": 51441760929.38,
       "year": 2024
     },
     {
@@ -116,77 +116,77 @@
       "rank": 17,
       "country": "Libya",
       "iso3": "LBY",
-      "value": 48487151215.35,
+      "value": 49472415094.71,
       "year": 2024
     },
     {
       "rank": 18,
       "country": "Zimbabwe",
       "iso3": "ZWE",
-      "value": 41521975830.24,
+      "value": 41539412071.78,
       "year": 2024
     },
     {
       "rank": 19,
-      "country": "Senegal",
-      "iso3": "SEN",
-      "value": 32169996051.85,
+      "country": "Guinea",
+      "iso3": "GIN",
+      "value": 38517218038.63,
       "year": 2024
     },
     {
       "rank": 20,
-      "country": "Mali",
-      "iso3": "MLI",
-      "value": 26761281076.77,
+      "country": "Senegal",
+      "iso3": "SEN",
+      "value": 37513090437.13,
       "year": 2024
     },
     {
       "rank": 21,
+      "country": "Mali",
+      "iso3": "MLI",
+      "value": 26815093732.28,
+      "year": 2024
+    },
+    {
+      "rank": 22,
+      "country": "Benin",
+      "iso3": "BEN",
+      "value": 25457375807.43,
+      "year": 2024
+    },
+    {
+      "rank": 23,
       "country": "Zambia",
       "iso3": "ZMB",
       "value": 25303185342.25,
       "year": 2024
     },
     {
-      "rank": 22,
-      "country": "Guinea",
-      "iso3": "GIN",
-      "value": 25008678293.41,
-      "year": 2024
-    },
-    {
-      "rank": 23,
+      "rank": 24,
       "country": "Burkina Faso",
       "iso3": "BFA",
       "value": 23136514855.76,
       "year": 2024
     },
     {
-      "rank": 24,
+      "rank": 25,
       "country": "Mozambique",
       "iso3": "MOZ",
-      "value": 22752244245.47,
-      "year": 2024
-    },
-    {
-      "rank": 25,
-      "country": "Benin",
-      "iso3": "BEN",
-      "value": 21482643706.42,
+      "value": 22799917987.64,
       "year": 2024
     },
     {
       "rank": 26,
       "country": "Gabon",
       "iso3": "GAB",
-      "value": 20895684425.68,
+      "value": 22739267337.24,
       "year": 2024
     },
     {
       "rank": 27,
       "country": "Chad",
       "iso3": "TCD",
-      "value": 19906706689.76,
+      "value": 19861595443.2,
       "year": 2024
     },
     {
@@ -200,7 +200,7 @@
       "rank": 29,
       "country": "Botswana",
       "iso3": "BWA",
-      "value": 19286251067.51,
+      "value": 19286250593.57,
       "year": 2024
     },
     {
@@ -212,30 +212,30 @@
     },
     {
       "rank": 31,
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "value": 16302968834.75,
+      "year": 2024
+    },
+    {
+      "rank": 32,
       "country": "Congo, Rep.",
       "iso3": "COG",
       "value": 15719986076.65,
       "year": 2024
     },
     {
-      "rank": 32,
+      "rank": 33,
       "country": "Rwanda",
       "iso3": "RWA",
       "value": 15111064181.97,
       "year": 2024
     },
     {
-      "rank": 33,
-      "country": "Mauritius",
-      "iso3": "MUS",
-      "value": 14938055690.36,
-      "year": 2024
-    },
-    {
       "rank": 34,
       "country": "Namibia",
       "iso3": "NAM",
-      "value": 13641190683.46,
+      "value": 13641190686.19,
       "year": 2024
     },
     {
@@ -247,30 +247,30 @@
     },
     {
       "rank": 36,
+      "country": "Somalia",
+      "iso3": "SOM",
+      "value": 12348000000.0,
+      "year": 2024
+    },
+    {
+      "rank": 37,
       "country": "South Sudan",
       "iso3": "SSD",
       "value": 11997800760.22,
       "year": 2015
     },
     {
-      "rank": 37,
-      "country": "Somalia",
-      "iso3": "SOM",
-      "value": 11967000000.0,
-      "year": 2024
-    },
-    {
       "rank": 38,
       "country": "Malawi",
       "iso3": "MWI",
-      "value": 11311971400.39,
+      "value": 11314304653.47,
       "year": 2024
     },
     {
       "rank": 39,
       "country": "Mauritania",
       "iso3": "MRT",
-      "value": 10879212033.48,
+      "value": 10813496067.95,
       "year": 2024
     },
     {
@@ -291,7 +291,7 @@
       "rank": 42,
       "country": "Eswatini",
       "iso3": "SWZ",
-      "value": 4858885840.77,
+      "value": 4960560795.69,
       "year": 2024
     },
     {
@@ -303,23 +303,23 @@
     },
     {
       "rank": 44,
-      "country": "Djibouti",
-      "iso3": "DJI",
-      "value": 4152145939.98,
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "value": 4290398570.88,
       "year": 2024
     },
     {
       "rank": 45,
-      "country": "Burundi",
-      "iso3": "BDI",
-      "value": 3037579858.38,
+      "country": "Djibouti",
+      "iso3": "DJI",
+      "value": 4152145322.16,
       "year": 2024
     },
     {
       "rank": 46,
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "value": 2751494281.07,
+      "country": "Burundi",
+      "iso3": "BDI",
+      "value": 3044885483.28,
       "year": 2024
     },
     {
@@ -333,14 +333,14 @@
       "rank": 48,
       "country": "Gambia",
       "iso3": "GMB",
-      "value": 2404888737.55,
+      "value": 2496254572.61,
       "year": 2024
     },
     {
       "rank": 49,
       "country": "Lesotho",
       "iso3": "LSO",
-      "value": 2391282547.8,
+      "value": 2391161409.64,
       "year": 2024
     },
     {
@@ -354,7 +354,7 @@
       "rank": 51,
       "country": "Guinea-Bissau",
       "iso3": "GNB",
-      "value": 2197777209.94,
+      "value": 2195806356.03,
       "year": 2024
     },
     {
@@ -368,7 +368,7 @@
       "rank": 53,
       "country": "Comoros",
       "iso3": "COM",
-      "value": 1610082688.27,
+      "value": 1597366083.27,
       "year": 2024
     },
     {
@@ -405,7 +405,7 @@
       "rank": 4,
       "country": "Benin",
       "iso3": "BEN",
-      "value": 7.45,
+      "value": 7.61,
       "year": 2024
     },
     {
@@ -438,16 +438,16 @@
     },
     {
       "rank": 9,
-      "country": "Senegal",
-      "iso3": "SEN",
-      "value": 6.46,
+      "country": "Guinea",
+      "iso3": "GIN",
+      "value": 6.47,
       "year": 2024
     },
     {
       "rank": 10,
-      "country": "Mauritania",
-      "iso3": "MRT",
-      "value": 6.31,
+      "country": "Senegal",
+      "iso3": "SEN",
+      "value": 6.28,
       "year": 2024
     },
     {
@@ -473,44 +473,44 @@
     },
     {
       "rank": 14,
+      "country": "Gambia",
+      "iso3": "GMB",
+      "value": 5.97,
+      "year": 2024
+    },
+    {
+      "rank": 15,
+      "country": "Mauritania",
+      "iso3": "MRT",
+      "value": 5.92,
+      "year": 2024
+    },
+    {
+      "rank": 16,
       "country": "Ghana",
       "iso3": "GHA",
       "value": 5.85,
       "year": 2024
     },
     {
-      "rank": 15,
-      "country": "Gambia",
-      "iso3": "GMB",
-      "value": 5.55,
-      "year": 2024
-    },
-    {
-      "rank": 16,
+      "rank": 17,
       "country": "Tanzania",
       "iso3": "TZA",
-      "value": 5.53,
-      "year": 2024
-    },
-    {
-      "rank": 17,
-      "country": "Guinea",
-      "iso3": "GIN",
-      "value": 5.35,
+      "value": 5.68,
       "year": 2024
     },
     {
       "rank": 18,
       "country": "Lesotho",
       "iso3": "LSO",
-      "value": 5.23,
+      "value": 5.22,
       "year": 2024
     },
     {
       "rank": 19,
       "country": "Mali",
       "iso3": "MLI",
-      "value": 5.02,
+      "value": 5.01,
       "year": 2024
     },
     {
@@ -522,177 +522,177 @@
     },
     {
       "rank": 21,
-      "country": "Chad",
-      "iso3": "TCD",
-      "value": 4.95,
-      "year": 2024
-    },
-    {
-      "rank": 22,
-      "country": "Mauritius",
-      "iso3": "MUS",
-      "value": 4.95,
-      "year": 2024
-    },
-    {
-      "rank": 23,
       "country": "Burkina Faso",
       "iso3": "BFA",
       "value": 4.83,
       "year": 2024
     },
     {
-      "rank": 24,
+      "rank": 22,
       "country": "Kenya",
       "iso3": "KEN",
       "value": 4.66,
       "year": 2024
     },
     {
-      "rank": 25,
-      "country": "Guinea-Bissau",
-      "iso3": "GNB",
-      "value": 4.41,
+      "rank": 23,
+      "country": "Morocco",
+      "iso3": "MAR",
+      "value": 4.36,
       "year": 2024
     },
     {
-      "rank": 26,
+      "rank": 24,
       "country": "Madagascar",
       "iso3": "MDG",
       "value": 4.32,
       "year": 2024
     },
     {
-      "rank": 27,
+      "rank": 25,
       "country": "Sierra Leone",
       "iso3": "SLE",
       "value": 4.29,
       "year": 2024
     },
     {
+      "rank": 26,
+      "country": "Guinea-Bissau",
+      "iso3": "GNB",
+      "value": 4.27,
+      "year": 2024
+    },
+    {
+      "rank": 27,
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "value": 4.21,
+      "year": 2024
+    },
+    {
       "rank": 28,
+      "country": "Libya",
+      "iso3": "LBY",
+      "value": 4.19,
+      "year": 2024
+    },
+    {
+      "rank": 29,
+      "country": "Chad",
+      "iso3": "TCD",
+      "value": 4.17,
+      "year": 2024
+    },
+    {
+      "rank": 30,
       "country": "Burundi",
       "iso3": "BDI",
       "value": 4.11,
       "year": 2024
     },
     {
-      "rank": 29,
-      "country": "Somalia",
-      "iso3": "SOM",
-      "value": 4.11,
-      "year": 2024
-    },
-    {
-      "rank": 30,
+      "rank": 31,
       "country": "Nigeria",
       "iso3": "NGA",
       "value": 4.07,
       "year": 2024
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "country": "Somalia",
+      "iso3": "SOM",
+      "value": 4.04,
+      "year": 2024
+    },
+    {
+      "rank": 33,
       "country": "Liberia",
       "iso3": "LBR",
       "value": 4.02,
       "year": 2024
     },
     {
-      "rank": 32,
+      "rank": 34,
       "country": "Zambia",
       "iso3": "ZMB",
       "value": 3.82,
       "year": 2024
     },
     {
-      "rank": 33,
-      "country": "Morocco",
-      "iso3": "MAR",
-      "value": 3.79,
-      "year": 2024
-    },
-    {
-      "rank": 34,
+      "rank": 35,
       "country": "Namibia",
       "iso3": "NAM",
       "value": 3.78,
       "year": 2024
     },
     {
-      "rank": 35,
+      "rank": 36,
       "country": "Algeria",
       "iso3": "DZA",
       "value": 3.7,
       "year": 2024
     },
     {
-      "rank": 36,
+      "rank": 37,
       "country": "Cameroon",
       "iso3": "CMR",
       "value": 3.52,
       "year": 2024
     },
     {
-      "rank": 37,
+      "rank": 38,
+      "country": "Comoros",
+      "iso3": "COM",
+      "value": 3.4,
+      "year": 2024
+    },
+    {
+      "rank": 39,
       "country": "Gabon",
       "iso3": "GAB",
       "value": 3.39,
       "year": 2024
     },
     {
-      "rank": 38,
+      "rank": 40,
       "country": "Seychelles",
       "iso3": "SYC",
       "value": 3.35,
       "year": 2024
     },
     {
-      "rank": 39,
-      "country": "Comoros",
-      "iso3": "COM",
-      "value": 3.3,
-      "year": 2024
-    },
-    {
-      "rank": 40,
+      "rank": 41,
       "country": "Eswatini",
       "iso3": "SWZ",
-      "value": 3.03,
+      "value": 3.01,
       "year": 2024
     },
     {
-      "rank": 41,
+      "rank": 42,
       "country": "Egypt",
       "iso3": "EGY",
       "value": 2.4,
       "year": 2024
     },
     {
-      "rank": 42,
+      "rank": 43,
       "country": "Mozambique",
       "iso3": "MOZ",
-      "value": 2.15,
+      "value": 2.17,
       "year": 2024
     },
     {
-      "rank": 43,
+      "rank": 44,
       "country": "Congo, Rep.",
       "iso3": "COG",
       "value": 2.1,
       "year": 2024
     },
     {
-      "rank": 44,
-      "country": "Libya",
-      "iso3": "LBY",
-      "value": 1.9,
-      "year": 2024
-    },
-    {
       "rank": 45,
       "country": "Zimbabwe",
       "iso3": "ZWE",
-      "value": 1.68,
+      "value": 1.74,
       "year": 2024
     },
     {
@@ -713,7 +713,7 @@
       "rank": 48,
       "country": "Central African Republic",
       "iso3": "CAF",
-      "value": 1.5,
+      "value": 1.54,
       "year": 2024
     },
     {
@@ -727,7 +727,7 @@
       "rank": 50,
       "country": "South Africa",
       "iso3": "ZAF",
-      "value": 0.53,
+      "value": 0.46,
       "year": 2024
     },
     {
@@ -1373,30 +1373,30 @@
     },
     {
       "rank": 34,
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "value": 3.25,
+      "year": 2024
+    },
+    {
+      "rank": 35,
       "country": "Mali",
       "iso3": "MLI",
       "value": 3.21,
       "year": 2024
     },
     {
-      "rank": 35,
+      "rank": 36,
       "country": "Congo, Rep.",
       "iso3": "COG",
       "value": 3.09,
       "year": 2024
     },
     {
-      "rank": 36,
+      "rank": 37,
       "country": "Tanzania",
       "iso3": "TZA",
       "value": 3.06,
-      "year": 2024
-    },
-    {
-      "rank": 37,
-      "country": "Equatorial Guinea",
-      "iso3": "GNQ",
-      "value": 2.92,
       "year": 2024
     },
     {
@@ -1459,7 +1459,7 @@
       "rank": 46,
       "country": "Central African Republic",
       "iso3": "CAF",
-      "value": 1.48,
+      "value": 1.47,
       "year": 2024
     },
     {
@@ -2263,7 +2263,7 @@
       "rank": 1,
       "country": "Morocco",
       "iso3": "MAR",
-      "value": 91.2,
+      "value": 91.18,
       "year": 2024
     },
     {
@@ -2368,7 +2368,7 @@
       "rank": 16,
       "country": "Senegal",
       "iso3": "SEN",
-      "value": 60.12,
+      "value": 62.26,
       "year": 2024
     },
     {
@@ -2387,16 +2387,16 @@
     },
     {
       "rank": 19,
-      "country": "Lesotho",
-      "iso3": "LSO",
-      "value": 51.8,
+      "country": "Gambia",
+      "iso3": "GMB",
+      "value": 57.1,
       "year": 2024
     },
     {
       "rank": 20,
-      "country": "Gambia",
-      "iso3": "GMB",
-      "value": 49.49,
+      "country": "Lesotho",
+      "iso3": "LSO",
+      "value": 51.8,
       "year": 2024
     },
     {
@@ -2534,59 +2534,59 @@
     },
     {
       "rank": 40,
+      "country": "Zambia",
+      "iso3": "ZMB",
+      "value": 25.2,
+      "year": 2022
+    },
+    {
+      "rank": 41,
       "country": "Sierra Leone",
       "iso3": "SLE",
       "value": 25.1,
       "year": 2024
     },
     {
-      "rank": 41,
+      "rank": 42,
       "country": "Ethiopia",
       "iso3": "ETH",
       "value": 21.94,
       "year": 2024
     },
     {
-      "rank": 42,
+      "rank": 43,
       "country": "Mozambique",
       "iso3": "MOZ",
       "value": 20.53,
       "year": 2024
     },
     {
-      "rank": 43,
+      "rank": 44,
       "country": "Congo, Dem. Rep.",
       "iso3": "COD",
       "value": 19.67,
       "year": 2024
     },
     {
-      "rank": 44,
+      "rank": 45,
       "country": "Malawi",
       "iso3": "MWI",
       "value": 18.96,
       "year": 2024
     },
     {
-      "rank": 45,
+      "rank": 46,
       "country": "Madagascar",
       "iso3": "MDG",
       "value": 18.68,
       "year": 2024
     },
     {
-      "rank": 46,
+      "rank": 47,
       "country": "Sudan",
       "iso3": "SDN",
       "value": 18.6,
       "year": 2017
-    },
-    {
-      "rank": 47,
-      "country": "Zambia",
-      "iso3": "ZMB",
-      "value": 17.1,
-      "year": 2024
     },
     {
       "rank": 48,
@@ -2641,8 +2641,8 @@
   "electricity_access": [
     {
       "rank": 1,
-      "country": "Tunisia",
-      "iso3": "TUN",
+      "country": "Algeria",
+      "iso3": "DZA",
       "value": 100.0,
       "year": 2024
     },
@@ -2655,29 +2655,29 @@
     },
     {
       "rank": 3,
+      "country": "Tunisia",
+      "iso3": "TUN",
+      "value": 100.0,
+      "year": 2024
+    },
+    {
+      "rank": 4,
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "value": 100.0,
+      "year": 2024
+    },
+    {
+      "rank": 5,
       "country": "Egypt",
       "iso3": "EGY",
       "value": 100.0,
       "year": 2024
     },
     {
-      "rank": 4,
+      "rank": 6,
       "country": "Seychelles",
       "iso3": "SYC",
-      "value": 100.0,
-      "year": 2024
-    },
-    {
-      "rank": 5,
-      "country": "Algeria",
-      "iso3": "DZA",
-      "value": 100.0,
-      "year": 2024
-    },
-    {
-      "rank": 6,
-      "country": "Mauritius",
-      "iso3": "MUS",
       "value": 100.0,
       "year": 2024
     },
@@ -3021,24 +3021,24 @@
   "literacy_rate": [
     {
       "rank": 1,
-      "country": "Mauritius",
-      "iso3": "MUS",
-      "value": 94.29,
-      "year": 2023
-    },
-    {
-      "rank": 2,
       "country": "Seychelles",
       "iso3": "SYC",
       "value": 93.95,
       "year": 2010
     },
     {
-      "rank": 3,
+      "rank": 2,
       "country": "Zimbabwe",
       "iso3": "ZWE",
       "value": 93.23,
       "year": 2019
+    },
+    {
+      "rank": 3,
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "value": 93.08,
+      "year": 2022
     },
     {
       "rank": 4,
@@ -3063,24 +3063,24 @@
     },
     {
       "rank": 7,
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "value": 88.94,
+      "year": 2023
+    },
+    {
+      "rank": 8,
       "country": "Gabon",
       "iso3": "GAB",
       "value": 88.86,
       "year": 2021
     },
     {
-      "rank": 8,
+      "rank": 9,
       "country": "Cabo Verde",
       "iso3": "CPV",
       "value": 88.47,
       "year": 2024
-    },
-    {
-      "rank": 9,
-      "country": "Equatorial Guinea",
-      "iso3": "GNQ",
-      "value": 88.31,
-      "year": 2000
     },
     {
       "rank": 10,
@@ -3098,73 +3098,73 @@
     },
     {
       "rank": 12,
+      "country": "Libya",
+      "iso3": "LBY",
+      "value": 86.71,
+      "year": 2006
+    },
+    {
+      "rank": 13,
       "country": "Tunisia",
       "iso3": "TUN",
       "value": 86.25,
       "year": 2023
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "country": "Tanzania",
+      "iso3": "TZA",
+      "value": 83.01,
+      "year": 2022
+    },
+    {
+      "rank": 15,
       "country": "Kenya",
       "iso3": "KEN",
       "value": 82.23,
       "year": 2000
     },
     {
-      "rank": 14,
+      "rank": 16,
       "country": "Botswana",
       "iso3": "BWA",
       "value": 81.19,
       "year": 2003
     },
     {
-      "rank": 15,
+      "rank": 17,
       "country": "Egypt",
       "iso3": "EGY",
-      "value": 79.45,
-      "year": 2022
-    },
-    {
-      "rank": 16,
-      "country": "Rwanda",
-      "iso3": "RWA",
-      "value": 78.76,
-      "year": 2022
-    },
-    {
-      "rank": 17,
-      "country": "Tanzania",
-      "iso3": "TZA",
-      "value": 78.21,
-      "year": 2022
-    },
-    {
-      "rank": 18,
-      "country": "Uganda",
-      "iso3": "UGA",
-      "value": 77.04,
+      "value": 80.36,
       "year": 2024
     },
     {
+      "rank": 18,
+      "country": "Rwanda",
+      "iso3": "RWA",
+      "value": 79.05,
+      "year": 2023
+    },
+    {
       "rank": 19,
+      "country": "Comoros",
+      "iso3": "COM",
+      "value": 76.87,
+      "year": 2024
+    },
+    {
+      "rank": 20,
       "country": "Ghana",
       "iso3": "GHA",
       "value": 76.49,
       "year": 2021
     },
     {
-      "rank": 20,
+      "rank": 21,
       "country": "Congo, Rep.",
       "iso3": "COG",
       "value": 76.11,
       "year": 2005
-    },
-    {
-      "rank": 21,
-      "country": "Comoros",
-      "iso3": "COM",
-      "value": 75.62,
-      "year": 2021
     },
     {
       "rank": 22,
@@ -3175,100 +3175,100 @@
     },
     {
       "rank": 23,
+      "country": "Malawi",
+      "iso3": "MWI",
+      "value": 74.93,
+      "year": 2024
+    },
+    {
+      "rank": 24,
       "country": "Madagascar",
       "iso3": "MDG",
       "value": 74.69,
       "year": 2021
     },
     {
-      "rank": 24,
-      "country": "Togo",
-      "iso3": "TGO",
-      "value": 72.6,
-      "year": 2022
+      "rank": 25,
+      "country": "Uganda",
+      "iso3": "UGA",
+      "value": 74.29,
+      "year": 2024
     },
     {
-      "rank": 25,
+      "rank": 26,
       "country": "Cameroon",
       "iso3": "CMR",
       "value": 72.55,
       "year": 2018
     },
     {
-      "rank": 26,
+      "rank": 27,
       "country": "Zambia",
       "iso3": "ZMB",
       "value": 71.77,
       "year": 2024
     },
     {
-      "rank": 27,
+      "rank": 28,
       "country": "Burundi",
       "iso3": "BDI",
       "value": 71.34,
       "year": 2020
     },
     {
-      "rank": 28,
+      "rank": 29,
+      "country": "Togo",
+      "iso3": "TGO",
+      "value": 70.99,
+      "year": 2022
+    },
+    {
+      "rank": 30,
       "country": "Nigeria",
       "iso3": "NGA",
       "value": 70.41,
       "year": 2024
     },
     {
-      "rank": 29,
-      "country": "Malawi",
-      "iso3": "MWI",
-      "value": 70.15,
-      "year": 2020
-    },
-    {
-      "rank": 30,
+      "rank": 31,
       "country": "Congo, Dem. Rep.",
       "iso3": "COD",
       "value": 68.5,
       "year": 2023
     },
     {
-      "rank": 31,
+      "rank": 32,
       "country": "Angola",
       "iso3": "AGO",
       "value": 68.18,
       "year": 2023
     },
     {
-      "rank": 32,
+      "rank": 33,
       "country": "Eritrea",
       "iso3": "ERI",
       "value": 64.66,
       "year": 2008
     },
     {
-      "rank": 33,
+      "rank": 34,
       "country": "Morocco",
       "iso3": "MAR",
       "value": 64.26,
       "year": 2014
     },
     {
-      "rank": 34,
+      "rank": 35,
       "country": "Guinea-Bissau",
       "iso3": "GNB",
       "value": 63.93,
       "year": 2022
     },
     {
-      "rank": 35,
+      "rank": 36,
       "country": "Mozambique",
       "iso3": "MOZ",
       "value": 61.67,
-      "year": 2022
-    },
-    {
-      "rank": 36,
-      "country": "Ethiopia",
-      "iso3": "ETH",
-      "value": 60.46,
       "year": 2022
     },
     {
@@ -3287,97 +3287,104 @@
     },
     {
       "rank": 39,
+      "country": "Ethiopia",
+      "iso3": "ETH",
+      "value": 58.24,
+      "year": 2024
+    },
+    {
+      "rank": 40,
       "country": "Somalia",
       "iso3": "SOM",
       "value": 54.12,
       "year": 2022
     },
     {
-      "rank": 40,
+      "rank": 41,
       "country": "Sudan",
       "iso3": "SDN",
       "value": 53.52,
       "year": 2008
     },
     {
-      "rank": 41,
+      "rank": 42,
       "country": "Gambia",
       "iso3": "GMB",
       "value": 51.64,
       "year": 2021
     },
     {
-      "rank": 42,
+      "rank": 43,
       "country": "Benin",
       "iso3": "BEN",
       "value": 51.38,
       "year": 2022
     },
     {
-      "rank": 43,
+      "rank": 44,
       "country": "Senegal",
       "iso3": "SEN",
       "value": 50.36,
       "year": 2023
     },
     {
-      "rank": 44,
+      "rank": 45,
       "country": "C\u00f4te d'Ivoire",
       "iso3": "CIV",
       "value": 50.0,
       "year": 2021
     },
     {
-      "rank": 45,
+      "rank": 46,
       "country": "Sierra Leone",
       "iso3": "SLE",
       "value": 43.58,
       "year": 2019
     },
     {
-      "rank": 46,
+      "rank": 47,
       "country": "Central African Republic",
       "iso3": "CAF",
       "value": 42.44,
       "year": 2019
     },
     {
-      "rank": 47,
+      "rank": 48,
       "country": "Burkina Faso",
       "iso3": "BFA",
       "value": 41.57,
       "year": 2023
     },
     {
-      "rank": 48,
+      "rank": 49,
       "country": "Guinea",
       "iso3": "GIN",
       "value": 39.62,
       "year": 2018
     },
     {
-      "rank": 49,
+      "rank": 50,
       "country": "Mali",
       "iso3": "MLI",
       "value": 35.63,
       "year": 2024
     },
     {
-      "rank": 50,
+      "rank": 51,
       "country": "Niger",
       "iso3": "NER",
       "value": 35.61,
       "year": 2022
     },
     {
-      "rank": 51,
+      "rank": 52,
       "country": "Chad",
       "iso3": "TCD",
       "value": 30.63,
       "year": 2019
     },
     {
-      "rank": 52,
+      "rank": 53,
       "country": "South Sudan",
       "iso3": "SSD",
       "value": 26.83,
@@ -3387,37 +3394,37 @@
   "fdi_inflows": [
     {
       "rank": 1,
-      "country": "Mozambique",
-      "iso3": "MOZ",
-      "value": 15.42,
+      "country": "Liberia",
+      "iso3": "LBR",
+      "value": 36.79,
       "year": 2024
     },
     {
       "rank": 2,
-      "country": "Namibia",
-      "iso3": "NAM",
-      "value": 14.18,
+      "country": "Mozambique",
+      "iso3": "MOZ",
+      "value": 15.39,
       "year": 2024
     },
     {
       "rank": 3,
-      "country": "Mauritania",
-      "iso3": "MRT",
-      "value": 13.24,
+      "country": "Namibia",
+      "iso3": "NAM",
+      "value": 14.65,
       "year": 2024
     },
     {
       "rank": 4,
-      "country": "Egypt",
-      "iso3": "EGY",
-      "value": 11.97,
+      "country": "Mauritania",
+      "iso3": "MRT",
+      "value": 13.32,
       "year": 2024
     },
     {
       "rank": 5,
-      "country": "Senegal",
-      "iso3": "SEN",
-      "value": 10.32,
+      "country": "Egypt",
+      "iso3": "EGY",
+      "value": 11.97,
       "year": 2024
     },
     {
@@ -3429,30 +3436,30 @@
     },
     {
       "rank": 7,
-      "country": "Liberia",
-      "iso3": "LBR",
-      "value": 9.87,
-      "year": 2024
-    },
-    {
-      "rank": 8,
-      "country": "Gambia",
-      "iso3": "GMB",
-      "value": 9.66,
-      "year": 2024
-    },
-    {
-      "rank": 9,
       "country": "Zambia",
       "iso3": "ZMB",
       "value": 9.32,
       "year": 2024
     },
     {
+      "rank": 8,
+      "country": "Gambia",
+      "iso3": "GMB",
+      "value": 9.31,
+      "year": 2024
+    },
+    {
+      "rank": 9,
+      "country": "Senegal",
+      "iso3": "SEN",
+      "value": 8.85,
+      "year": 2024
+    },
+    {
       "rank": 10,
       "country": "Somalia",
       "iso3": "SOM",
-      "value": 6.39,
+      "value": 6.2,
       "year": 2024
     },
     {
@@ -3464,58 +3471,58 @@
     },
     {
       "rank": 12,
-      "country": "Guinea",
-      "iso3": "GIN",
-      "value": 5.61,
-      "year": 2024
-    },
-    {
-      "rank": 13,
       "country": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
       "iso3": "STP",
       "value": 4.68,
       "year": 2024
     },
     {
-      "rank": 14,
+      "rank": 13,
       "country": "Mauritius",
       "iso3": "MUS",
-      "value": 4.56,
+      "value": 4.18,
       "year": 2024
     },
     {
-      "rank": 15,
+      "rank": 14,
       "country": "Cabo Verde",
       "iso3": "CPV",
       "value": 4.05,
       "year": 2024
     },
     {
-      "rank": 16,
-      "country": "Congo, Dem. Rep.",
-      "iso3": "COD",
-      "value": 3.85,
-      "year": 2024
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "country": "Congo, Rep.",
       "iso3": "COG",
       "value": 3.84,
       "year": 2024
     },
     {
+      "rank": 16,
+      "country": "Congo, Dem. Rep.",
+      "iso3": "COD",
+      "value": 3.8,
+      "year": 2024
+    },
+    {
+      "rank": 17,
+      "country": "Guinea",
+      "iso3": "GIN",
+      "value": 3.64,
+      "year": 2024
+    },
+    {
       "rank": 18,
-      "country": "Rwanda",
-      "iso3": "RWA",
-      "value": 3.79,
+      "country": "C\u00f4te d'Ivoire",
+      "iso3": "CIV",
+      "value": 3.58,
       "year": 2024
     },
     {
       "rank": 19,
-      "country": "C\u00f4te d'Ivoire",
-      "iso3": "CIV",
-      "value": 3.58,
+      "country": "Rwanda",
+      "iso3": "RWA",
+      "value": 3.51,
       "year": 2024
     },
     {
@@ -3529,7 +3536,7 @@
       "rank": 21,
       "country": "Mali",
       "iso3": "MLI",
-      "value": 3.44,
+      "value": 3.43,
       "year": 2024
     },
     {
@@ -3550,7 +3557,7 @@
       "rank": 24,
       "country": "Eswatini",
       "iso3": "SWZ",
-      "value": 2.79,
+      "value": 2.73,
       "year": 2024
     },
     {
@@ -3562,30 +3569,30 @@
     },
     {
       "rank": 26,
-      "country": "Tanzania",
-      "iso3": "TZA",
-      "value": 2.17,
-      "year": 2024
-    },
-    {
-      "rank": 27,
       "country": "Ghana",
       "iso3": "GHA",
       "value": 2.12,
       "year": 2024
     },
     {
+      "rank": 27,
+      "country": "Burundi",
+      "iso3": "BDI",
+      "value": 2.03,
+      "year": 2024
+    },
+    {
       "rank": 28,
-      "country": "Togo",
-      "iso3": "TGO",
-      "value": 1.9,
+      "country": "Tanzania",
+      "iso3": "TZA",
+      "value": 1.96,
       "year": 2024
     },
     {
       "rank": 29,
-      "country": "Benin",
-      "iso3": "BEN",
-      "value": 1.85,
+      "country": "Togo",
+      "iso3": "TGO",
+      "value": 1.9,
       "year": 2024
     },
     {
@@ -3618,9 +3625,9 @@
     },
     {
       "rank": 34,
-      "country": "Gabon",
-      "iso3": "GAB",
-      "value": 1.48,
+      "country": "Benin",
+      "iso3": "BEN",
+      "value": 1.56,
       "year": 2024
     },
     {
@@ -3632,23 +3639,23 @@
     },
     {
       "rank": 36,
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "value": 1.47,
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "value": 1.42,
       "year": 2024
     },
     {
       "rank": 37,
       "country": "Libya",
       "iso3": "LBY",
-      "value": 1.44,
+      "value": 1.41,
       "year": 2024
     },
     {
       "rank": 38,
-      "country": "Equatorial Guinea",
-      "iso3": "GNQ",
-      "value": 1.42,
+      "country": "Gabon",
+      "iso3": "GAB",
+      "value": 1.36,
       "year": 2024
     },
     {
@@ -3667,16 +3674,16 @@
     },
     {
       "rank": 41,
-      "country": "Burundi",
-      "iso3": "BDI",
-      "value": 1.1,
+      "country": "Morocco",
+      "iso3": "MAR",
+      "value": 1.08,
       "year": 2024
     },
     {
       "rank": 42,
-      "country": "Morocco",
-      "iso3": "MAR",
-      "value": 1.09,
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "value": 0.94,
       "year": 2024
     },
     {
@@ -3704,7 +3711,7 @@
       "rank": 46,
       "country": "South Africa",
       "iso3": "ZAF",
-      "value": 0.58,
+      "value": 0.55,
       "year": 2024
     },
     {

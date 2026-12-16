@@ -967,7 +967,7 @@
     "latest": {
       "electricity_access": 55.5,
       "fdi_inflows": -1.08,
-      "gdp": 103080538044.06,
+      "gdp": 103080538044.04,
       "gdp_growth": 4.95,
       "inflation": 28.24,
       "internet_users": 40.7,
@@ -1280,7 +1280,7 @@
         },
         {
           "year": 2024,
-          "value": 103080538044.06
+          "value": 103080538044.04
         }
       ],
       "gdp_growth": [
@@ -1926,9 +1926,9 @@
     "lng": 2.6323,
     "latest": {
       "electricity_access": 59.0,
-      "fdi_inflows": 1.85,
-      "gdp": 21482643706.42,
-      "gdp_growth": 7.45,
+      "fdi_inflows": 1.56,
+      "gdp": 25457375807.43,
+      "gdp_growth": 7.61,
       "inflation": 1.16,
       "internet_users": 33.98,
       "life_expectancy": 60.96,
@@ -2042,205 +2042,205 @@
       "fdi_inflows": [
         {
           "year": 2000,
-          "value": -0.36
+          "value": -0.31
         },
         {
           "year": 2001,
-          "value": 0.46
+          "value": 0.39
         },
         {
           "year": 2002,
-          "value": -0.46
+          "value": -0.39
         },
         {
           "year": 2003,
-          "value": 0.2
+          "value": 0.17
         },
         {
           "year": 2004,
-          "value": -0.66
+          "value": -0.55
         },
         {
           "year": 2005,
-          "value": -0.13
+          "value": -0.11
         },
         {
           "year": 2006,
-          "value": -0.18
+          "value": -0.15
         },
         {
           "year": 2007,
-          "value": 1.7
+          "value": 1.42
         },
         {
           "year": 2008,
-          "value": 0.49
+          "value": 0.41
         },
         {
           "year": 2009,
-          "value": -0.19
+          "value": -0.16
         },
         {
           "year": 2010,
-          "value": 0.56
+          "value": 0.47
         },
         {
           "year": 2011,
-          "value": 1.51
+          "value": 1.26
         },
         {
           "year": 2012,
-          "value": 2.53
+          "value": 2.11
         },
         {
           "year": 2013,
-          "value": 2.88
+          "value": 2.41
         },
         {
           "year": 2014,
-          "value": 3.05
+          "value": 2.56
         },
         {
           "year": 2015,
-          "value": 1.32
+          "value": 1.1
         },
         {
           "year": 2016,
-          "value": 1.11
+          "value": 0.94
         },
         {
           "year": 2017,
-          "value": 1.58
+          "value": 1.33
         },
         {
           "year": 2018,
-          "value": 1.36
+          "value": 1.15
         },
         {
           "year": 2019,
-          "value": 1.52
+          "value": 1.26
         },
         {
           "year": 2020,
-          "value": 1.11
+          "value": 0.93
         },
         {
           "year": 2021,
-          "value": 1.96
+          "value": 1.66
         },
         {
           "year": 2022,
-          "value": 2.16
+          "value": 1.83
         },
         {
           "year": 2023,
-          "value": 2.25
+          "value": 1.92
         },
         {
           "year": 2024,
-          "value": 1.85
+          "value": 1.56
         }
       ],
       "gdp": [
         {
           "year": 2000,
-          "value": 3519991440.48
+          "value": 4169190908.43
         },
         {
           "year": 2001,
-          "value": 3666222635.14
+          "value": 4341101617.72
         },
         {
           "year": 2002,
-          "value": 4194342686.22
+          "value": 5031930110.51
         },
         {
           "year": 2003,
-          "value": 5349258094.48
+          "value": 6395797472.81
         },
         {
           "year": 2004,
-          "value": 6190270380.5
+          "value": 7422362210.17
         },
         {
           "year": 2005,
-          "value": 6567654954.39
+          "value": 7871891580.79
         },
         {
           "year": 2006,
-          "value": 7034111314.89
+          "value": 8444264204.88
         },
         {
           "year": 2007,
-          "value": 8169048382.84
+          "value": 9794968276.76
         },
         {
           "year": 2008,
-          "value": 9787734526.24
+          "value": 11752022921.45
         },
         {
           "year": 2009,
-          "value": 9738626517.0
+          "value": 11720905456.93
         },
         {
           "year": 2010,
-          "value": 9535345015.78
+          "value": 11429751631.8
         },
         {
           "year": 2011,
-          "value": 10693321363.66
+          "value": 12778663404.95
         },
         {
           "year": 2012,
-          "value": 11141358115.9
+          "value": 13345720862.84
         },
         {
           "year": 2013,
-          "value": 12517845123.93
+          "value": 14945478808.46
         },
         {
           "year": 2014,
-          "value": 13284527846.91
+          "value": 15867290259.16
         },
         {
           "year": 2015,
-          "value": 11388160996.77
+          "value": 13566455392.94
         },
         {
           "year": 2016,
-          "value": 11821065853.38
+          "value": 13991137411.01
         },
         {
           "year": 2017,
-          "value": 12701655836.95
+          "value": 15082886708.89
         },
         {
           "year": 2018,
-          "value": 14262408089.93
+          "value": 16910796078.03
         },
         {
           "year": 2019,
-          "value": 14391686313.46
+          "value": 17340901439.57
         },
         {
           "year": 2020,
-          "value": 15686741883.93
+          "value": 18697004629.52
         },
         {
           "year": 2021,
-          "value": 17687623530.34
+          "value": 20838481187.37
         },
         {
           "year": 2022,
-          "value": 17425405090.86
+          "value": 20544991316.61
         },
         {
           "year": 2023,
-          "value": 19673291004.14
+          "value": 23110664892.04
         },
         {
           "year": 2024,
-          "value": 21482643706.42
+          "value": 25457375807.43
         }
       ],
       "gdp_growth": [
@@ -2254,7 +2254,7 @@
         },
         {
           "year": 2002,
-          "value": 4.64
+          "value": 4.66
         },
         {
           "year": 2003,
@@ -2262,23 +2262,23 @@
         },
         {
           "year": 2004,
-          "value": 4.43
+          "value": 4.49
         },
         {
           "year": 2005,
-          "value": 1.71
+          "value": 1.74
         },
         {
           "year": 2006,
-          "value": 3.94
+          "value": 3.95
         },
         {
           "year": 2007,
-          "value": 5.99
+          "value": 6.09
         },
         {
           "year": 2008,
-          "value": 4.9
+          "value": 5.01
         },
         {
           "year": 2009,
@@ -2294,7 +2294,7 @@
         },
         {
           "year": 2012,
-          "value": 4.81
+          "value": 4.87
         },
         {
           "year": 2013,
@@ -2302,35 +2302,35 @@
         },
         {
           "year": 2014,
-          "value": 6.36
+          "value": 6.46
         },
         {
           "year": 2015,
-          "value": 1.78
+          "value": 1.83
         },
         {
           "year": 2016,
-          "value": 3.34
+          "value": 3.44
         },
         {
           "year": 2017,
-          "value": 5.67
+          "value": 5.7
         },
         {
           "year": 2018,
-          "value": 6.7
+          "value": 6.73
         },
         {
           "year": 2019,
-          "value": 6.87
+          "value": 7.1
         },
         {
           "year": 2020,
-          "value": 3.85
+          "value": 3.76
         },
         {
           "year": 2021,
-          "value": 7.16
+          "value": 7.27
         },
         {
           "year": 2022,
@@ -2338,11 +2338,11 @@
         },
         {
           "year": 2023,
-          "value": 6.35
+          "value": 6.4
         },
         {
           "year": 2024,
-          "value": 7.45
+          "value": 7.61
         }
       ],
       "inflation": [
@@ -2899,7 +2899,7 @@
     "latest": {
       "electricity_access": 80.2,
       "fdi_inflows": 3.0,
-      "gdp": 19286251067.51,
+      "gdp": 19286250593.57,
       "gdp_growth": -2.78,
       "inflation": 2.82,
       "internet_users": 57.46,
@@ -3038,7 +3038,7 @@
         },
         {
           "year": 2006,
-          "value": 4.91
+          "value": 4.96
         },
         {
           "year": 2007,
@@ -3140,7 +3140,7 @@
         },
         {
           "year": 2006,
-          "value": 9919158482.41
+          "value": 9812572411.19
         },
         {
           "year": 2007,
@@ -3208,11 +3208,11 @@
         },
         {
           "year": 2023,
-          "value": 19413614554.69
+          "value": 19413614078.79
         },
         {
           "year": 2024,
-          "value": 19286251067.51
+          "value": 19286250593.57
         }
       ],
       "gdp_growth": [
@@ -4450,7 +4450,7 @@
         },
         {
           "year": 2021,
-          "value": 18.15
+          "value": 14.01
         },
         {
           "year": 2022,
@@ -4826,8 +4826,8 @@
     "lng": 29.3639,
     "latest": {
       "electricity_access": 20.1,
-      "fdi_inflows": 1.1,
-      "gdp": 3037579858.38,
+      "fdi_inflows": 2.03,
+      "gdp": 3044885483.28,
       "gdp_growth": 4.11,
       "inflation": 20.21,
       "internet_users": 8.6,
@@ -5006,31 +5006,31 @@
         },
         {
           "year": 2018,
-          "value": 0.23
+          "value": 0.24
         },
         {
           "year": 2019,
-          "value": 1.05
+          "value": 2.72
         },
         {
           "year": 2020,
-          "value": 0.66
+          "value": 1.3
         },
         {
           "year": 2021,
-          "value": 0.65
+          "value": 0.36
         },
         {
           "year": 2022,
-          "value": 0.63
+          "value": 1.34
         },
         {
           "year": 2023,
-          "value": 0.99
+          "value": 1.81
         },
         {
           "year": 2024,
-          "value": 1.1
+          "value": 2.03
         }
       ],
       "gdp": [
@@ -5132,7 +5132,7 @@
         },
         {
           "year": 2024,
-          "value": 3037579858.38
+          "value": 3044885483.28
         }
       ],
       "gdp_growth": [
@@ -7044,7 +7044,7 @@
         },
         {
           "year": 2020,
-          "value": 40773241177.05
+          "value": 40755507945.33
         },
         {
           "year": 2021,
@@ -7150,7 +7150,7 @@
         },
         {
           "year": 2021,
-          "value": 3.34
+          "value": 3.38
         },
         {
           "year": 2022,
@@ -7706,10 +7706,10 @@
     "lng": 21.6407,
     "latest": {
       "electricity_access": 18.2,
-      "fdi_inflows": 1.47,
-      "gdp": 2751494281.07,
-      "gdp_growth": 1.5,
-      "inflation": 1.48,
+      "fdi_inflows": 0.94,
+      "gdp": 4290398570.88,
+      "gdp_growth": 1.54,
+      "inflation": 1.47,
       "internet_users": 13.78,
       "life_expectancy": 57.67,
       "literacy_rate": 42.44,
@@ -7822,205 +7822,205 @@
       "fdi_inflows": [
         {
           "year": 2000,
-          "value": 0.1
+          "value": 0.06
         },
         {
           "year": 2001,
-          "value": 0.56
+          "value": 0.34
         },
         {
           "year": 2002,
-          "value": 0.57
+          "value": 0.34
         },
         {
           "year": 2003,
-          "value": 0.99
+          "value": 0.6
         },
         {
           "year": 2004,
-          "value": 1.19
+          "value": 0.72
         },
         {
           "year": 2005,
-          "value": 0.75
+          "value": 0.46
         },
         {
           "year": 2006,
-          "value": 2.37
+          "value": 1.44
         },
         {
           "year": 2007,
-          "value": 3.34
+          "value": 2.03
         },
         {
           "year": 2008,
-          "value": 5.87
+          "value": 3.57
         },
         {
           "year": 2009,
-          "value": 2.05
+          "value": 1.4
         },
         {
           "year": 2010,
-          "value": 2.87
+          "value": 1.96
         },
         {
           "year": 2011,
-          "value": 1.51
+          "value": 1.03
         },
         {
           "year": 2012,
-          "value": 2.79
+          "value": 1.91
         },
         {
           "year": 2013,
-          "value": 0.11
+          "value": 0.07
         },
         {
           "year": 2014,
-          "value": 0.18
+          "value": 0.13
         },
         {
           "year": 2015,
-          "value": 0.18
+          "value": 0.12
         },
         {
           "year": 2016,
-          "value": 0.56
+          "value": 0.39
         },
         {
           "year": 2017,
-          "value": 1.18
+          "value": 0.81
         },
         {
           "year": 2018,
-          "value": 0.44
+          "value": 0.29
         },
         {
           "year": 2019,
-          "value": -0.21
+          "value": -0.14
         },
         {
           "year": 2020,
-          "value": -0.36
+          "value": -0.24
         },
         {
           "year": 2021,
-          "value": 1.17
+          "value": 0.76
         },
         {
           "year": 2022,
-          "value": 0.7
+          "value": 0.45
         },
         {
           "year": 2023,
-          "value": -1.05
+          "value": -0.68
         },
         {
           "year": 2024,
-          "value": 1.47
+          "value": 0.94
         }
       ],
       "gdp": [
         {
           "year": 2000,
-          "value": 916777282.69
+          "value": 1507528829.12
         },
         {
           "year": 2001,
-          "value": 932648604.75
+          "value": 1533627168.32
         },
         {
           "year": 2002,
-          "value": 996068144.88
+          "value": 1637913125.74
         },
         {
           "year": 2003,
-          "value": 1142315522.54
+          "value": 1878399439.56
         },
         {
           "year": 2004,
-          "value": 1272360517.32
+          "value": 2092242419.56
         },
         {
           "year": 2005,
-          "value": 1337894378.74
+          "value": 2200004933.82
         },
         {
           "year": 2006,
-          "value": 1461859762.33
+          "value": 2403850308.84
         },
         {
           "year": 2007,
-          "value": 1699811294.95
+          "value": 2795133208.73
         },
         {
           "year": 2008,
-          "value": 1993407888.5
+          "value": 3277916739.03
         },
         {
           "year": 2009,
-          "value": 2067381665.25
+          "value": 3024518163.42
         },
         {
           "year": 2010,
-          "value": 2142591540.4
+          "value": 3134547263.61
         },
         {
           "year": 2011,
-          "value": 2437982705.12
+          "value": 3566696871.39
         },
         {
           "year": 2012,
-          "value": 2510126512.23
+          "value": 3672241162.15
         },
         {
           "year": 2013,
-          "value": 1691544110.19
+          "value": 2474680968.78
         },
         {
           "year": 2014,
-          "value": 1894813389.4
+          "value": 2772054037.15
         },
         {
           "year": 2015,
-          "value": 1695825714.19
+          "value": 2480943805.68
         },
         {
           "year": 2016,
-          "value": 1825018144.66
+          "value": 2669949389.53
         },
         {
           "year": 2017,
-          "value": 2072349972.68
+          "value": 3031785990.6
         },
         {
           "year": 2018,
-          "value": 2220979146.11
+          "value": 3333138547.08
         },
         {
           "year": 2019,
-          "value": 2221301351.44
+          "value": 3333142672.98
         },
         {
           "year": 2020,
-          "value": 2326720900.38
+          "value": 3572072604.51
         },
         {
           "year": 2021,
-          "value": 2516498412.46
+          "value": 3876470855.29
         },
         {
           "year": 2022,
-          "value": 2382618615.02
+          "value": 3683437702.56
         },
         {
           "year": 2023,
-          "value": 2555492085.95
+          "value": 3944026222.87
         },
         {
           "year": 2024,
-          "value": 2751494281.07
+          "value": 4290398570.88
         }
       ],
       "gdp_growth": [
@@ -8062,7 +8062,7 @@
         },
         {
           "year": 2009,
-          "value": 8.59
+          "value": 8.57
         },
         {
           "year": 2010,
@@ -8098,19 +8098,19 @@
         },
         {
           "year": 2018,
-          "value": 3.79
+          "value": 3.82
         },
         {
           "year": 2019,
-          "value": 3.1
+          "value": 2.97
         },
         {
           "year": 2020,
-          "value": 0.9
+          "value": 3.41
         },
         {
           "year": 2021,
-          "value": 0.98
+          "value": 3.44
         },
         {
           "year": 2022,
@@ -8122,7 +8122,7 @@
         },
         {
           "year": 2024,
-          "value": 1.5
+          "value": 1.54
         }
       ],
       "inflation": [
@@ -8220,11 +8220,11 @@
         },
         {
           "year": 2023,
-          "value": 2.98
+          "value": 2.99
         },
         {
           "year": 2024,
-          "value": 1.48
+          "value": 1.47
         }
       ],
       "internet_users": [
@@ -8651,8 +8651,8 @@
     "latest": {
       "electricity_access": 13.4,
       "fdi_inflows": 0.01,
-      "gdp": 19906706689.76,
-      "gdp_growth": 4.95,
+      "gdp": 19861595443.2,
+      "gdp_growth": 4.17,
       "inflation": 8.9,
       "internet_users": 12.63,
       "life_expectancy": 55.24,
@@ -8964,7 +8964,7 @@
         },
         {
           "year": 2024,
-          "value": 19906706689.76
+          "value": 19861595443.2
         }
       ],
       "gdp_growth": [
@@ -9066,7 +9066,7 @@
         },
         {
           "year": 2024,
-          "value": 4.95
+          "value": 4.17
         }
       ],
       "inflation": [
@@ -9611,12 +9611,12 @@
     "latest": {
       "electricity_access": 91.7,
       "fdi_inflows": 0.44,
-      "gdp": 1610082688.27,
-      "gdp_growth": 3.3,
+      "gdp": 1597366083.27,
+      "gdp_growth": 3.4,
       "inflation": 5.05,
       "internet_users": 32.52,
       "life_expectancy": 67.02,
-      "literacy_rate": 75.62,
+      "literacy_rate": 76.87,
       "population": 866628.0,
       "unemployment": 3.81
     },
@@ -9868,63 +9868,63 @@
         },
         {
           "year": 2010,
-          "value": 907979446.42
+          "value": 907979447.15
         },
         {
           "year": 2011,
-          "value": 1023087475.68
+          "value": 1023087474.89
         },
         {
           "year": 2012,
-          "value": 1015842906.66
+          "value": 1015842907.05
         },
         {
           "year": 2013,
-          "value": 1116223107.03
+          "value": 1116223107.24
         },
         {
           "year": 2014,
-          "value": 1149587562.07
+          "value": 1149587560.91
         },
         {
           "year": 2015,
-          "value": 966029600.86
+          "value": 966029599.8
         },
         {
           "year": 2016,
-          "value": 1012835493.19
+          "value": 1012835492.52
         },
         {
           "year": 2017,
-          "value": 1077439756.59
+          "value": 1077439756.12
         },
         {
           "year": 2018,
-          "value": 1188797449.39
+          "value": 1188797449.96
         },
         {
           "year": 2019,
-          "value": 1195019531.9
+          "value": 1195019531.04
         },
         {
           "year": 2020,
-          "value": 1225039196.61
+          "value": 1225039195.94
         },
         {
           "year": 2021,
-          "value": 1299039312.22
+          "value": 1299039311.76
         },
         {
           "year": 2022,
-          "value": 1279542248.96
+          "value": 1279542248.45
         },
         {
           "year": 2023,
-          "value": 1465977684.31
+          "value": 1449038897.53
         },
         {
           "year": 2024,
-          "value": 1610082688.27
+          "value": 1597366083.27
         }
       ],
       "gdp_growth": [
@@ -10022,11 +10022,11 @@
         },
         {
           "year": 2023,
-          "value": 3.19
+          "value": 3.1
         },
         {
           "year": 2024,
-          "value": 3.3
+          "value": 3.4
         }
       ],
       "inflation": [
@@ -10339,6 +10339,10 @@
         {
           "year": 2021,
           "value": 75.62
+        },
+        {
+          "year": 2024,
+          "value": 76.87
         }
       ],
       "population": [
@@ -11506,8 +11510,8 @@
     "lng": 15.3222,
     "latest": {
       "electricity_access": 22.5,
-      "fdi_inflows": 3.85,
-      "gdp": 75716176105.07,
+      "fdi_inflows": 3.8,
+      "gdp": 76724026273.99,
       "gdp_growth": 6.1,
       "inflation": 2.89,
       "internet_users": 19.67,
@@ -11718,7 +11722,7 @@
         },
         {
           "year": 2024,
-          "value": 3.85
+          "value": 3.8
         }
       ],
       "gdp": [
@@ -11808,11 +11812,11 @@
         },
         {
           "year": 2021,
-          "value": 59067289573.51
+          "value": 59091295716.73
         },
         {
           "year": 2022,
-          "value": 70422346142.2
+          "value": 70432585748.73
         },
         {
           "year": 2023,
@@ -11820,7 +11824,7 @@
         },
         {
           "year": 2024,
-          "value": 75716176105.07
+          "value": 76724026273.99
         }
       ],
       "gdp_growth": [
@@ -12211,10 +12215,6 @@
         {
           "year": 2018,
           "value": 73.55
-        },
-        {
-          "year": 2020,
-          "value": 65.68
         },
         {
           "year": 2023,
@@ -13177,10 +13177,6 @@
           "value": 50.04
         },
         {
-          "year": 2019,
-          "value": 56.96
-        },
-        {
           "year": 2021,
           "value": 50.0
         }
@@ -13403,7 +13399,7 @@
     "latest": {
       "electricity_access": 69.2,
       "fdi_inflows": 1.63,
-      "gdp": 4152145939.98,
+      "gdp": 4152145322.16,
       "gdp_growth": 6.98,
       "inflation": 2.11,
       "internet_users": 65.3,
@@ -13577,19 +13573,19 @@
         },
         {
           "year": 2015,
-          "value": 5.93
+          "value": 5.94
         },
         {
           "year": 2016,
-          "value": 6.14
+          "value": 6.27
         },
         {
           "year": 2017,
-          "value": 5.97
+          "value": 5.98
         },
         {
           "year": 2018,
-          "value": 5.83
+          "value": 5.86
         },
         {
           "year": 2019,
@@ -13597,7 +13593,7 @@
         },
         {
           "year": 2020,
-          "value": 5.03
+          "value": 4.97
         },
         {
           "year": 2021,
@@ -13605,7 +13601,7 @@
         },
         {
           "year": 2022,
-          "value": 5.25
+          "value": 5.36
         },
         {
           "year": 2023,
@@ -13679,31 +13675,31 @@
         },
         {
           "year": 2015,
-          "value": 2424391785.44
+          "value": 2420794391.21
         },
         {
           "year": 2016,
-          "value": 2604955228.7
+          "value": 2552405174.4
         },
         {
           "year": 2017,
-          "value": 2762581334.23
+          "value": 2758998655.2
         },
         {
           "year": 2018,
-          "value": 2913464658.09
+          "value": 2899674208.45
         },
         {
           "year": 2019,
-          "value": 3088851450.31
+          "value": 3088852752.35
         },
         {
           "year": 2020,
-          "value": 3144136196.62
+          "value": 3181070329.34
         },
         {
           "year": 2021,
-          "value": 3392796953.09
+          "value": 3392795449.05
         },
         {
           "year": 2022,
@@ -13715,7 +13711,7 @@
         },
         {
           "year": 2024,
-          "value": 4152145939.98
+          "value": 4152145322.16
         }
       ],
       "gdp_growth": [
@@ -14285,12 +14281,12 @@
     "latest": {
       "electricity_access": 100.0,
       "fdi_inflows": 11.97,
-      "gdp": 389059910593.1,
+      "gdp": 389059911003.57,
       "gdp_growth": 2.4,
       "inflation": 28.27,
       "internet_users": 74.65,
       "life_expectancy": 71.81,
-      "literacy_rate": 79.45,
+      "literacy_rate": 80.36,
       "population": 116538258.0,
       "unemployment": 6.82
     },
@@ -14594,11 +14590,11 @@
         },
         {
           "year": 2023,
-          "value": 395926071447.59
+          "value": 395926075163.01
         },
         {
           "year": 2024,
-          "value": 389059910593.1
+          "value": 389059911003.57
         }
       ],
       "gdp_growth": [
@@ -15041,6 +15037,14 @@
         {
           "year": 2022,
           "value": 79.45
+        },
+        {
+          "year": 2023,
+          "value": 80.0
+        },
+        {
+          "year": 2024,
+          "value": 80.36
         }
       ],
       "population": [
@@ -15263,10 +15267,10 @@
       "fdi_inflows": 1.42,
       "gdp": 13254388261.13,
       "gdp_growth": 0.4,
-      "inflation": 2.92,
+      "inflation": 3.25,
       "internet_users": 63.3,
       "life_expectancy": 63.91,
-      "literacy_rate": 88.31,
+      "literacy_rate": 88.94,
       "population": 1892516.0,
       "unemployment": 8.29
     },
@@ -15750,15 +15754,15 @@
         },
         {
           "year": 2017,
-          "value": 0.74
+          "value": 0.75
         },
         {
           "year": 2018,
-          "value": 1.06
+          "value": 1.35
         },
         {
           "year": 2019,
-          "value": 1.53
+          "value": 1.24
         },
         {
           "year": 2020,
@@ -15766,19 +15770,19 @@
         },
         {
           "year": 2021,
-          "value": -0.1
+          "value": 3.72
         },
         {
           "year": 2022,
-          "value": 4.79
+          "value": 2.93
         },
         {
           "year": 2023,
-          "value": 2.86
+          "value": 0.54
         },
         {
           "year": 2024,
-          "value": 2.92
+          "value": 3.25
         }
       ],
       "internet_users": [
@@ -15989,6 +15993,10 @@
         {
           "year": 2000,
           "value": 88.31
+        },
+        {
+          "year": 2023,
+          "value": 88.94
         }
       ],
       "population": [
@@ -16870,9 +16878,9 @@
     "lng": 31.4659,
     "latest": {
       "electricity_access": 89.3,
-      "fdi_inflows": 2.79,
-      "gdp": 4858885840.77,
-      "gdp_growth": 3.03,
+      "fdi_inflows": 2.73,
+      "gdp": 4960560795.69,
+      "gdp_growth": 3.01,
       "inflation": 2.6,
       "internet_users": 63.4,
       "life_expectancy": 64.26,
@@ -17082,7 +17090,7 @@
         },
         {
           "year": 2024,
-          "value": 2.79
+          "value": 2.73
         }
       ],
       "gdp": [
@@ -17164,27 +17172,27 @@
         },
         {
           "year": 2019,
-          "value": 4617018958.69
+          "value": 4617006240.54
         },
         {
           "year": 2020,
-          "value": 4134677809.5
+          "value": 4134665544.97
         },
         {
           "year": 2021,
-          "value": 4807069277.2
+          "value": 4807069534.25
         },
         {
           "year": 2022,
-          "value": 4746660273.51
+          "value": 4745609154.91
         },
         {
           "year": 2023,
-          "value": 4621191261.84
+          "value": 4620455464.71
         },
         {
           "year": 2024,
-          "value": 4858885840.77
+          "value": 4960560795.69
         }
       ],
       "gdp_growth": [
@@ -17278,15 +17286,15 @@
         },
         {
           "year": 2022,
-          "value": 0.39
+          "value": 0.36
         },
         {
           "year": 2023,
-          "value": 3.53
+          "value": 3.54
         },
         {
           "year": 2024,
-          "value": 3.03
+          "value": 3.01
         }
       ],
       "inflation": [
@@ -17581,6 +17589,10 @@
           "value": 81.66
         },
         {
+          "year": 2007,
+          "value": 87.7
+        },
+        {
           "year": 2022,
           "value": 90.75
         }
@@ -17803,12 +17815,12 @@
     "latest": {
       "electricity_access": 56.6,
       "fdi_inflows": 2.69,
-      "gdp": 149740297952.38,
+      "gdp": 149740297952.99,
       "gdp_growth": 7.61,
       "inflation": 21.04,
       "internet_users": 21.94,
       "life_expectancy": 67.6,
-      "literacy_rate": 60.46,
+      "literacy_rate": 58.24,
       "population": 132059767.0,
       "unemployment": 3.36
     },
@@ -18096,27 +18108,27 @@
         },
         {
           "year": 2019,
-          "value": 91834517113.64
+          "value": 91834517112.63
         },
         {
           "year": 2020,
-          "value": 98676811062.0
+          "value": 98676811061.4
         },
         {
           "year": 2021,
-          "value": 109070960370.97
+          "value": 109070960371.86
         },
         {
           "year": 2022,
-          "value": 123140304665.4
+          "value": 123140304666.0
         },
         {
           "year": 2023,
-          "value": 135874093203.18
+          "value": 135874093202.49
         },
         {
           "year": 2024,
-          "value": 149740297952.38
+          "value": 149740297952.99
         }
       ],
       "gdp_growth": [
@@ -18549,12 +18561,12 @@
           "value": 55.05
         },
         {
-          "year": 2021,
-          "value": 54.89
-        },
-        {
           "year": 2022,
           "value": 60.46
+        },
+        {
+          "year": 2024,
+          "value": 58.24
         }
       ],
       "population": [
@@ -18774,8 +18786,8 @@
     "lng": 9.45162,
     "latest": {
       "electricity_access": 95.1,
-      "fdi_inflows": 1.48,
-      "gdp": 20895684425.68,
+      "fdi_inflows": 1.36,
+      "gdp": 22739267337.24,
       "gdp_growth": 3.39,
       "inflation": 1.17,
       "internet_users": 68.72,
@@ -18978,15 +18990,15 @@
         },
         {
           "year": 2022,
-          "value": 4.89
+          "value": 4.76
         },
         {
           "year": 2023,
-          "value": -1.46
+          "value": -1.32
         },
         {
           "year": 2024,
-          "value": 1.48
+          "value": 1.36
         }
       ],
       "gdp": [
@@ -19080,15 +19092,15 @@
         },
         {
           "year": 2022,
-          "value": 20440655695.23
+          "value": 21006778698.58
         },
         {
           "year": 2023,
-          "value": 19388372070.98
+          "value": 21405968848.76
         },
         {
           "year": 2024,
-          "value": 20895684425.68
+          "value": 22739267337.24
         }
       ],
       "gdp_growth": [
@@ -19722,11 +19734,11 @@
     "lng": -16.5885,
     "latest": {
       "electricity_access": 69.0,
-      "fdi_inflows": 9.66,
-      "gdp": 2404888737.55,
-      "gdp_growth": 5.55,
+      "fdi_inflows": 9.31,
+      "gdp": 2496254572.61,
+      "gdp_growth": 5.97,
       "inflation": 11.56,
-      "internet_users": 49.49,
+      "internet_users": 57.1,
       "life_expectancy": 66.06,
       "literacy_rate": 51.64,
       "population": 2759988.0,
@@ -19934,7 +19946,7 @@
         },
         {
           "year": 2024,
-          "value": 9.66
+          "value": 9.31
         }
       ],
       "gdp": [
@@ -20036,7 +20048,7 @@
         },
         {
           "year": 2024,
-          "value": 2404888737.55
+          "value": 2496254572.61
         }
       ],
       "gdp_growth": [
@@ -20138,7 +20150,7 @@
         },
         {
           "year": 2024,
-          "value": 5.55
+          "value": 5.97
         }
       ],
       "inflation": [
@@ -20342,7 +20354,7 @@
         },
         {
           "year": 2024,
-          "value": 49.49
+          "value": 57.1
         }
       ],
       "life_expectancy": [
@@ -20988,11 +21000,11 @@
         },
         {
           "year": 2022,
-          "value": 73919003212.2
+          "value": 73919003209.99
         },
         {
           "year": 2023,
-          "value": 80547146875.95
+          "value": 80547146875.66
         },
         {
           "year": 2024,
@@ -21417,10 +21429,6 @@
           "value": 71.5
         },
         {
-          "year": 2015,
-          "value": 60.2
-        },
-        {
           "year": 2017,
           "value": 64.49
         },
@@ -21646,9 +21654,9 @@
     "lng": -13.7,
     "latest": {
       "electricity_access": 53.8,
-      "fdi_inflows": 5.61,
-      "gdp": 25008678293.41,
-      "gdp_growth": 5.35,
+      "fdi_inflows": 3.64,
+      "gdp": 38517218038.63,
+      "gdp_growth": 6.47,
       "inflation": 8.12,
       "internet_users": 33.3,
       "life_expectancy": 60.9,
@@ -21782,31 +21790,31 @@
         },
         {
           "year": 2005,
-          "value": 2.45
+          "value": 1.81
         },
         {
           "year": 2006,
-          "value": 2.96
+          "value": 2.34
         },
         {
           "year": 2007,
-          "value": 6.14
+          "value": 4.63
         },
         {
           "year": 2008,
-          "value": 5.48
+          "value": 4.01
         },
         {
           "year": 2009,
-          "value": 1.36
+          "value": 0.89
         },
         {
           "year": 2011,
-          "value": 14.09
+          "value": 9.45
         },
         {
           "year": 2012,
-          "value": 7.93
+          "value": 5.08
         },
         {
           "year": 2013,
@@ -21814,47 +21822,47 @@
         },
         {
           "year": 2014,
-          "value": -0.84
+          "value": -0.53
         },
         {
           "year": 2015,
-          "value": 0.61
+          "value": 0.4
         },
         {
           "year": 2016,
-          "value": 18.83
+          "value": 12.08
         },
         {
           "year": 2017,
-          "value": 5.59
+          "value": 3.5
         },
         {
           "year": 2018,
-          "value": 2.98
+          "value": 1.97
         },
         {
           "year": 2019,
-          "value": 0.33
+          "value": 0.22
         },
         {
           "year": 2020,
-          "value": 1.25
+          "value": 0.75
         },
         {
           "year": 2021,
-          "value": 1.16
+          "value": 0.75
         },
         {
           "year": 2022,
-          "value": 3.31
+          "value": 2.15
         },
         {
           "year": 2023,
-          "value": 5.87
+          "value": 3.66
         },
         {
           "year": 2024,
-          "value": 5.61
+          "value": 3.64
         }
       ],
       "gdp": [
@@ -21880,83 +21888,83 @@
         },
         {
           "year": 2005,
-          "value": 4282468636.91
+          "value": 5795223123.57
         },
         {
           "year": 2006,
-          "value": 4220019845.26
+          "value": 5346295231.83
         },
         {
           "year": 2007,
-          "value": 6281918226.34
+          "value": 8335908316.66
         },
         {
           "year": 2008,
-          "value": 6964179983.17
+          "value": 9531922062.12
         },
         {
           "year": 2009,
-          "value": 6716905339.73
+          "value": 10256928257.67
         },
         {
           "year": 2010,
-          "value": 6853467145.53
+          "value": 9387704272.08
         },
         {
           "year": 2011,
-          "value": 6785137203.33
+          "value": 10122212266.37
         },
         {
           "year": 2012,
-          "value": 7638044556.85
+          "value": 11918871011.04
         },
         {
           "year": 2013,
-          "value": 8376613539.28
+          "value": 13070506665.24
         },
         {
           "year": 2014,
-          "value": 8778473372.82
+          "value": 13989707747.82
         },
         {
           "year": 2015,
-          "value": 8794201742.85
+          "value": 13386390597.94
         },
         {
           "year": 2016,
-          "value": 8595955222.5
+          "value": 13398780363.49
         },
         {
           "year": 2017,
-          "value": 10324668271.14
+          "value": 16519752861.47
         },
         {
           "year": 2018,
-          "value": 11857030366.79
+          "value": 17926617651.78
         },
         {
           "year": 2019,
-          "value": 13442861496.45
+          "value": 20504352061.0
         },
         {
           "year": 2020,
-          "value": 14088693742.95
+          "value": 23459093472.17
         },
         {
           "year": 2021,
-          "value": 17069115737.83
+          "value": 26289840906.97
         },
         {
           "year": 2022,
-          "value": 19910452541.92
+          "value": 30552666238.02
         },
         {
           "year": 2023,
-          "value": 22407615556.06
+          "value": 35927234442.32
         },
         {
           "year": 2024,
-          "value": 25008678293.41
+          "value": 38517218038.63
         }
       ],
       "gdp_growth": [
@@ -21986,79 +21994,79 @@
         },
         {
           "year": 2006,
-          "value": 1.19
+          "value": 2.56
         },
         {
           "year": 2007,
-          "value": 6.82
+          "value": 7.51
         },
         {
           "year": 2008,
-          "value": 4.13
-        },
-        {
-          "year": 2009,
-          "value": -1.12
-        },
-        {
-          "year": 2010,
-          "value": 4.81
-        },
-        {
-          "year": 2011,
           "value": 5.61
         },
         {
+          "year": 2009,
+          "value": 4.79
+        },
+        {
+          "year": 2010,
+          "value": 3.63
+        },
+        {
+          "year": 2011,
+          "value": 4.24
+        },
+        {
           "year": 2012,
-          "value": 5.92
+          "value": 7.78
         },
         {
           "year": 2013,
-          "value": 3.95
+          "value": 3.25
         },
         {
           "year": 2014,
-          "value": 3.7
+          "value": 6.86
         },
         {
           "year": 2015,
-          "value": 3.83
+          "value": 1.14
         },
         {
           "year": 2016,
-          "value": 10.82
+          "value": 9.53
         },
         {
           "year": 2017,
-          "value": 10.3
+          "value": 12.17
         },
         {
           "year": 2018,
-          "value": 6.36
+          "value": 7.59
         },
         {
           "year": 2019,
-          "value": 5.62
+          "value": 7.31
         },
         {
           "year": 2020,
-          "value": 4.7
+          "value": 6.2
         },
         {
           "year": 2021,
-          "value": 5.58
+          "value": 6.93
         },
         {
           "year": 2022,
-          "value": 3.97
+          "value": 4.53
         },
         {
           "year": 2023,
-          "value": 5.54
+          "value": 6.59
         },
         {
           "year": 2024,
-          "value": 5.35
+          "value": 6.47
         }
       ],
       "inflation": [
@@ -22583,8 +22591,8 @@
     "latest": {
       "electricity_access": 43.7,
       "fdi_inflows": 1.21,
-      "gdp": 2197777209.94,
-      "gdp_growth": 4.41,
+      "gdp": 2195806356.03,
+      "gdp_growth": 4.27,
       "inflation": 3.77,
       "internet_users": 29.78,
       "life_expectancy": 64.25,
@@ -22766,15 +22774,15 @@
         },
         {
           "year": 2019,
-          "value": 4.49
+          "value": 4.88
         },
         {
           "year": 2020,
-          "value": 1.23
+          "value": 1.35
         },
         {
           "year": 2021,
-          "value": 0.97
+          "value": 1.0
         },
         {
           "year": 2022,
@@ -22868,27 +22876,27 @@
         },
         {
           "year": 2019,
-          "value": 1596214680.13
+          "value": 1469677102.66
         },
         {
           "year": 2020,
-          "value": 1705062169.81
+          "value": 1553753899.91
         },
         {
           "year": 2021,
-          "value": 1907611288.23
+          "value": 1849848973.64
         },
         {
           "year": 2022,
-          "value": 1856239954.82
+          "value": 1856443186.44
         },
         {
           "year": 2023,
-          "value": 2076748678.12
+          "value": 2076645026.23
         },
         {
           "year": 2024,
-          "value": 2197777209.94
+          "value": 2195806356.03
         }
       ],
       "gdp_growth": [
@@ -22958,11 +22966,11 @@
         },
         {
           "year": 2016,
-          "value": 5.43
+          "value": 5.31
         },
         {
           "year": 2017,
-          "value": 4.66
+          "value": 4.79
         },
         {
           "year": 2018,
@@ -22970,27 +22978,27 @@
         },
         {
           "year": 2019,
-          "value": 5.33
+          "value": 3.41
         },
         {
           "year": 2020,
-          "value": 2.89
+          "value": -1.42
         },
         {
           "year": 2021,
-          "value": 5.02
+          "value": 8.64
         },
         {
           "year": 2022,
-          "value": 5.46
+          "value": 8.69
         },
         {
           "year": 2023,
-          "value": 4.63
+          "value": 4.56
         },
         {
           "year": 2024,
-          "value": 4.41
+          "value": 4.27
         }
       ],
       "inflation": [
@@ -24479,8 +24487,8 @@
     "latest": {
       "electricity_access": 60.6,
       "fdi_inflows": 0.62,
-      "gdp": 2391282547.8,
-      "gdp_growth": 5.23,
+      "gdp": 2391161409.64,
+      "gdp_growth": 5.22,
       "inflation": 6.11,
       "internet_users": 51.8,
       "life_expectancy": 57.8,
@@ -24780,19 +24788,19 @@
         },
         {
           "year": 2021,
-          "value": 2412130056.56
+          "value": 2412306066.89
         },
         {
           "year": 2022,
-          "value": 2354980960.03
+          "value": 2350123530.7
         },
         {
           "year": 2023,
-          "value": 2129871529.53
+          "value": 2129871529.07
         },
         {
           "year": 2024,
-          "value": 2391282547.8
+          "value": 2391161409.64
         }
       ],
       "gdp_growth": [
@@ -24886,15 +24894,15 @@
         },
         {
           "year": 2022,
-          "value": 2.39
+          "value": 2.4
         },
         {
           "year": 2023,
-          "value": 1.69
+          "value": 1.67
         },
         {
           "year": 2024,
-          "value": 5.23
+          "value": 5.22
         }
       ],
       "inflation": [
@@ -25221,10 +25229,6 @@
           "value": 86.24
         },
         {
-          "year": 2019,
-          "value": 92.4
-        },
-        {
           "year": 2024,
           "value": 90.45
         }
@@ -25446,7 +25450,7 @@
     "lng": -10.7957,
     "latest": {
       "electricity_access": 34.9,
-      "fdi_inflows": 9.87,
+      "fdi_inflows": 36.79,
       "gdp": 4779300900.0,
       "gdp_growth": 4.02,
       "inflation": 8.21,
@@ -25630,7 +25634,7 @@
         },
         {
           "year": 2024,
-          "value": 9.87
+          "value": 36.79
         }
       ],
       "gdp": [
@@ -26137,6 +26141,10 @@
       ],
       "literacy_rate": [
         {
+          "year": 2008,
+          "value": 54.02
+        },
+        {
           "year": 2010,
           "value": 59.4
         }
@@ -26358,12 +26366,13 @@
     "lng": 13.1072,
     "latest": {
       "electricity_access": 77.4,
-      "fdi_inflows": 1.44,
-      "gdp": 48487151215.35,
-      "gdp_growth": 1.9,
+      "fdi_inflows": 1.41,
+      "gdp": 49472415094.71,
+      "gdp_growth": 4.19,
       "inflation": 2.13,
       "internet_users": 81.95,
       "life_expectancy": 71.12,
+      "literacy_rate": 86.71,
       "population": 7381023.0,
       "unemployment": 19.09
     },
@@ -26533,11 +26542,11 @@
         },
         {
           "year": 2023,
-          "value": 1.81
+          "value": 1.8
         },
         {
           "year": 2024,
-          "value": 1.44
+          "value": 1.41
         }
       ],
       "gdp": [
@@ -26635,11 +26644,11 @@
         },
         {
           "year": 2023,
-          "value": 44027664915.19
+          "value": 44029950447.58
         },
         {
           "year": 2024,
-          "value": 48487151215.35
+          "value": 49472415094.71
         }
       ],
       "gdp_growth": [
@@ -26729,19 +26738,19 @@
         },
         {
           "year": 2021,
-          "value": 28.3
+          "value": 27.33
         },
         {
           "year": 2022,
-          "value": -8.3
+          "value": -8.63
         },
         {
           "year": 2023,
-          "value": 10.2
+          "value": 10.47
         },
         {
           "year": 2024,
-          "value": 1.9
+          "value": 4.19
         }
       ],
       "inflation": [
@@ -27050,7 +27059,12 @@
           "value": 71.12
         }
       ],
-      "literacy_rate": [],
+      "literacy_rate": [
+        {
+          "year": 2006,
+          "value": 86.71
+        }
+      ],
       "population": [
         {
           "year": 2000,
@@ -28229,12 +28243,12 @@
     "latest": {
       "electricity_access": 15.6,
       "fdi_inflows": 2.98,
-      "gdp": 11311971400.39,
+      "gdp": 11314304653.47,
       "gdp_growth": 1.67,
       "inflation": 32.18,
       "internet_users": 18.96,
       "life_expectancy": 67.56,
-      "literacy_rate": 70.15,
+      "literacy_rate": 74.93,
       "population": 21655286.0,
       "unemployment": 5.05
     },
@@ -28518,31 +28532,31 @@
         },
         {
           "year": 2018,
-          "value": 9879220354.29
+          "value": 9879220354.35
         },
         {
           "year": 2019,
-          "value": 11051852712.61
+          "value": 11051852712.63
         },
         {
           "year": 2020,
-          "value": 11769313597.85
+          "value": 11769313597.8
         },
         {
           "year": 2021,
-          "value": 12378119199.08
+          "value": 12378119199.04
         },
         {
           "year": 2022,
-          "value": 12429059928.1
+          "value": 12429059928.09
         },
         {
           "year": 2023,
-          "value": 13363669672.94
+          "value": 13363669672.96
         },
         {
           "year": 2024,
-          "value": 11311971400.39
+          "value": 11314304653.47
         }
       ],
       "gdp_growth": [
@@ -28955,6 +28969,10 @@
       ],
       "literacy_rate": [
         {
+          "year": 2008,
+          "value": 64.98
+        },
+        {
           "year": 2017,
           "value": 72.83
         },
@@ -28963,8 +28981,8 @@
           "value": 76.72
         },
         {
-          "year": 2020,
-          "value": 70.15
+          "year": 2024,
+          "value": 74.93
         }
       ],
       "population": [
@@ -29184,9 +29202,9 @@
     "lng": -7.50034,
     "latest": {
       "electricity_access": 49.5,
-      "fdi_inflows": 3.44,
-      "gdp": 26761281076.77,
-      "gdp_growth": 5.02,
+      "fdi_inflows": 3.43,
+      "gdp": 26815093732.28,
+      "gdp_growth": 5.01,
       "inflation": 3.21,
       "internet_users": 36.8,
       "life_expectancy": 60.67,
@@ -29396,17 +29414,17 @@
         },
         {
           "year": 2024,
-          "value": 3.44
+          "value": 3.43
         }
       ],
       "gdp": [
         {
           "year": 2000,
-          "value": 3521570875.85
+          "value": 3521570875.91
         },
         {
           "year": 2001,
-          "value": 4124281593.69
+          "value": 4124281593.72
         },
         {
           "year": 2002,
@@ -29418,47 +29436,47 @@
         },
         {
           "year": 2004,
-          "value": 6485774930.42
+          "value": 6485774930.48
         },
         {
           "year": 2005,
-          "value": 7429066951.57
+          "value": 7429066951.48
         },
         {
           "year": 2006,
-          "value": 8212007553.99
+          "value": 8212007554.03
         },
         {
           "year": 2007,
-          "value": 9699047442.58
+          "value": 9699047442.51
         },
         {
           "year": 2008,
-          "value": 11462490840.22
+          "value": 11462490840.28
         },
         {
           "year": 2009,
-          "value": 12155217832.8
+          "value": 12155217832.88
         },
         {
           "year": 2010,
-          "value": 12710739159.5
+          "value": 12710739159.4
         },
         {
           "year": 2011,
-          "value": 15452791788.94
+          "value": 15452791789.0
         },
         {
           "year": 2012,
-          "value": 14795114602.61
+          "value": 14795114602.64
         },
         {
           "year": 2013,
-          "value": 15747192681.0
+          "value": 15747192680.91
         },
         {
           "year": 2014,
-          "value": 17081681993.26
+          "value": 17081681993.17
         },
         {
           "year": 2015,
@@ -29498,7 +29516,7 @@
         },
         {
           "year": 2024,
-          "value": 26761281076.77
+          "value": 26815093732.28
         }
       ],
       "gdp_growth": [
@@ -29600,7 +29618,7 @@
         },
         {
           "year": 2024,
-          "value": 5.02
+          "value": 5.01
         }
       ],
       "inflation": [
@@ -29919,6 +29937,10 @@
           "value": 26.18
         },
         {
+          "year": 2009,
+          "value": 30.94
+        },
+        {
           "year": 2010,
           "value": 31.1
         },
@@ -30156,9 +30178,9 @@
     "lng": -15.9824,
     "latest": {
       "electricity_access": 52.2,
-      "fdi_inflows": 13.24,
-      "gdp": 10879212033.48,
-      "gdp_growth": 6.31,
+      "fdi_inflows": 13.32,
+      "gdp": 10813496067.95,
+      "gdp_growth": 5.92,
       "inflation": 2.49,
       "internet_users": 45.78,
       "life_expectancy": 68.71,
@@ -30292,7 +30314,7 @@
         },
         {
           "year": 2005,
-          "value": 27.65
+          "value": 27.56
         },
         {
           "year": 2006,
@@ -30300,11 +30322,11 @@
         },
         {
           "year": 2007,
-          "value": 3.21
+          "value": 3.22
         },
         {
           "year": 2008,
-          "value": 6.58
+          "value": 6.68
         },
         {
           "year": 2009,
@@ -30320,7 +30342,7 @@
         },
         {
           "year": 2012,
-          "value": 20.6
+          "value": 20.58
         },
         {
           "year": 2013,
@@ -30340,7 +30362,7 @@
         },
         {
           "year": 2017,
-          "value": 8.63
+          "value": 8.62
         },
         {
           "year": 2018,
@@ -30352,7 +30374,7 @@
         },
         {
           "year": 2020,
-          "value": 11.23
+          "value": 11.22
         },
         {
           "year": 2021,
@@ -30360,41 +30382,41 @@
         },
         {
           "year": 2022,
-          "value": 14.66
+          "value": 14.69
         },
         {
           "year": 2023,
-          "value": 7.94
+          "value": 7.92
         },
         {
           "year": 2024,
-          "value": 13.24
+          "value": 13.32
         }
       ],
       "gdp": [
         {
           "year": 2000,
-          "value": 1779520886.47
+          "value": 1779514630.1
         },
         {
           "year": 2001,
-          "value": 1746063557.61
+          "value": 1748657308.52
         },
         {
           "year": 2002,
-          "value": 1777057481.26
+          "value": 1778808540.13
         },
         {
           "year": 2003,
-          "value": 2051147606.74
+          "value": 2050082386.95
         },
         {
           "year": 2004,
-          "value": 2362501023.24
+          "value": 2362542605.23
         },
         {
           "year": 2005,
-          "value": 2936019525.6
+          "value": 2945705417.59
         },
         {
           "year": 2006,
@@ -30402,15 +30424,15 @@
         },
         {
           "year": 2007,
-          "value": 4346212355.03
+          "value": 4327870676.88
         },
         {
           "year": 2008,
-          "value": 5206437193.8
+          "value": 5127579905.9
         },
         {
           "year": 2009,
-          "value": 4714595547.75
+          "value": 4714029215.62
         },
         {
           "year": 2010,
@@ -30422,11 +30444,11 @@
         },
         {
           "year": 2012,
-          "value": 6728208836.22
+          "value": 6733884350.64
         },
         {
           "year": 2013,
-          "value": 7230646063.36
+          "value": 7230505722.06
         },
         {
           "year": 2014,
@@ -30434,27 +30456,27 @@
         },
         {
           "year": 2015,
-          "value": 6182303676.55
+          "value": 6182160509.49
         },
         {
           "year": 2016,
-          "value": 6407900701.26
+          "value": 6414615431.38
         },
         {
           "year": 2017,
-          "value": 6812472965.34
+          "value": 6825704628.16
         },
         {
           "year": 2018,
-          "value": 7475471309.52
+          "value": 7476868650.03
         },
         {
           "year": 2019,
-          "value": 7894764885.82
+          "value": 7894585438.16
         },
         {
           "year": 2020,
-          "value": 8260567356.82
+          "value": 8267977857.11
         },
         {
           "year": 2021,
@@ -30462,15 +30484,15 @@
         },
         {
           "year": 2022,
-          "value": 9562497460.55
+          "value": 9540351595.58
         },
         {
           "year": 2023,
-          "value": 10687541640.13
+          "value": 10706476033.73
         },
         {
           "year": 2024,
-          "value": 10879212033.48
+          "value": 10813496067.95
         }
       ],
       "gdp_growth": [
@@ -30572,7 +30594,7 @@
         },
         {
           "year": 2024,
-          "value": 6.31
+          "value": 5.92
         }
       ],
       "inflation": [
@@ -31116,13 +31138,13 @@
     "lng": 57.4977,
     "latest": {
       "electricity_access": 100.0,
-      "fdi_inflows": 4.56,
-      "gdp": 14938055690.36,
-      "gdp_growth": 4.95,
+      "fdi_inflows": 4.18,
+      "gdp": 16302968834.75,
+      "gdp_growth": 4.21,
       "inflation": 3.6,
       "internet_users": 73.31,
       "life_expectancy": 73.79,
-      "literacy_rate": 94.29,
+      "literacy_rate": 93.08,
       "population": 1245779.0,
       "unemployment": 5.55
     },
@@ -31284,51 +31306,51 @@
         },
         {
           "year": 2013,
-          "value": 2.36
+          "value": 2.27
         },
         {
           "year": 2014,
-          "value": 3.44
+          "value": 3.32
         },
         {
           "year": 2015,
-          "value": 1.78
+          "value": 1.71
         },
         {
           "year": 2016,
-          "value": 2.97
+          "value": 2.86
         },
         {
           "year": 2017,
-          "value": 3.45
+          "value": 3.33
         },
         {
           "year": 2018,
-          "value": 3.08
+          "value": 2.97
         },
         {
           "year": 2019,
-          "value": 3.03
+          "value": 2.81
         },
         {
           "year": 2020,
-          "value": 1.94
+          "value": 1.78
         },
         {
           "year": 2021,
-          "value": 2.24
+          "value": 2.05
         },
         {
           "year": 2022,
-          "value": 4.22
+          "value": 3.87
         },
         {
           "year": 2023,
-          "value": 5.66
+          "value": 5.19
         },
         {
           "year": 2024,
-          "value": 4.56
+          "value": 4.18
         }
       ],
       "gdp": [
@@ -31386,51 +31408,51 @@
         },
         {
           "year": 2013,
-          "value": 12434596541.3
+          "value": 12903175162.48
         },
         {
           "year": 2014,
-          "value": 13230490081.57
+          "value": 13714657851.02
         },
         {
           "year": 2015,
-          "value": 12162211503.08
+          "value": 12646255922.55
         },
         {
           "year": 2016,
-          "value": 12757680846.57
+          "value": 13252364822.65
         },
         {
           "year": 2017,
-          "value": 13896938315.28
+          "value": 14432241282.03
         },
         {
           "year": 2018,
-          "value": 14957535715.97
+          "value": 15501585411.85
         },
         {
           "year": 2019,
-          "value": 14645235204.62
+          "value": 15782421573.82
         },
         {
           "year": 2020,
-          "value": 11566111137.56
+          "value": 12655243040.16
         },
         {
           "year": 2021,
-          "value": 11622048696.81
+          "value": 12710623368.68
         },
         {
           "year": 2022,
-          "value": 12936444123.3
+          "value": 14102894170.86
         },
         {
           "year": 2023,
-          "value": 14072212290.46
+          "value": 15358396720.81
         },
         {
           "year": 2024,
-          "value": 14938055690.36
+          "value": 16302968834.75
         }
       ],
       "gdp_growth": [
@@ -31492,47 +31514,47 @@
         },
         {
           "year": 2014,
-          "value": 3.86
+          "value": 3.53
         },
         {
           "year": 2015,
-          "value": 3.72
+          "value": 3.63
         },
         {
           "year": 2016,
-          "value": 3.89
+          "value": 3.96
         },
         {
           "year": 2017,
-          "value": 3.95
+          "value": 3.83
         },
         {
           "year": 2018,
-          "value": 4.12
+          "value": 3.98
         },
         {
           "year": 2019,
-          "value": 2.86
+          "value": 2.82
         },
         {
           "year": 2020,
-          "value": -14.2
+          "value": -13.81
         },
         {
           "year": 2021,
-          "value": 3.34
+          "value": 3.99
         },
         {
           "year": 2022,
-          "value": 8.34
+          "value": 7.22
         },
         {
           "year": 2023,
-          "value": 4.7
+          "value": 4.5
         },
         {
           "year": 2024,
-          "value": 4.95
+          "value": 4.21
         }
       ],
       "inflation": [
@@ -31872,11 +31894,11 @@
         },
         {
           "year": 2021,
-          "value": 92.98
+          "value": 92.92
         },
         {
-          "year": 2023,
-          "value": 94.29
+          "year": 2022,
+          "value": 93.08
         }
       ],
       "population": [
@@ -32096,11 +32118,11 @@
     "lng": -6.8704,
     "latest": {
       "electricity_access": 100.0,
-      "fdi_inflows": 1.09,
-      "gdp": 160610994054.73,
-      "gdp_growth": 3.79,
+      "fdi_inflows": 1.08,
+      "gdp": 162398355747.94,
+      "gdp_growth": 4.36,
       "inflation": 0.99,
-      "internet_users": 91.2,
+      "internet_users": 91.18,
       "life_expectancy": 75.49,
       "literacy_rate": 64.26,
       "population": 38081173.0,
@@ -32304,11 +32326,11 @@
         },
         {
           "year": 2023,
-          "value": 0.73
+          "value": 0.72
         },
         {
           "year": 2024,
-          "value": 1.09
+          "value": 1.08
         }
       ],
       "gdp": [
@@ -32406,11 +32428,11 @@
         },
         {
           "year": 2023,
-          "value": 146036093666.76
+          "value": 146615594534.14
         },
         {
           "year": 2024,
-          "value": 160610994054.73
+          "value": 162398355747.94
         }
       ],
       "gdp_growth": [
@@ -32508,11 +32530,11 @@
         },
         {
           "year": 2023,
-          "value": 3.66
+          "value": 3.79
         },
         {
           "year": 2024,
-          "value": 3.79
+          "value": 4.36
         }
       ],
       "inflation": [
@@ -32716,7 +32738,7 @@
         },
         {
           "year": 2024,
-          "value": 91.2
+          "value": 91.18
         }
       ],
       "life_expectancy": [
@@ -33064,9 +33086,9 @@
     "lng": 32.5713,
     "latest": {
       "electricity_access": 36.9,
-      "fdi_inflows": 15.42,
-      "gdp": 22752244245.47,
-      "gdp_growth": 2.15,
+      "fdi_inflows": 15.39,
+      "gdp": 22799917987.64,
+      "gdp_growth": 2.17,
       "inflation": 4.08,
       "internet_users": 20.53,
       "life_expectancy": 63.8,
@@ -33272,11 +33294,11 @@
         },
         {
           "year": 2023,
-          "value": 12.82
+          "value": 12.83
         },
         {
           "year": 2024,
-          "value": 15.42
+          "value": 15.39
         }
       ],
       "gdp": [
@@ -33370,15 +33392,15 @@
         },
         {
           "year": 2022,
-          "value": 18884232598.87
+          "value": 18883528581.37
         },
         {
           "year": 2023,
-          "value": 20927498317.31
+          "value": 20921079532.61
         },
         {
           "year": 2024,
-          "value": 22752244245.47
+          "value": 22799917987.64
         }
       ],
       "gdp_growth": [
@@ -33472,15 +33494,15 @@
         },
         {
           "year": 2022,
-          "value": 4.37
+          "value": 4.36
         },
         {
           "year": 2023,
-          "value": 5.5
+          "value": 5.48
         },
         {
           "year": 2024,
-          "value": 2.15
+          "value": 2.17
         }
       ],
       "inflation": [
@@ -34012,8 +34034,8 @@
     "lng": 17.0931,
     "latest": {
       "electricity_access": 59.3,
-      "fdi_inflows": 14.18,
-      "gdp": 13641190683.46,
+      "fdi_inflows": 14.65,
+      "gdp": 13641190686.19,
       "gdp_growth": 3.78,
       "inflation": 4.24,
       "internet_users": 64.87,
@@ -34224,7 +34246,7 @@
         },
         {
           "year": 2024,
-          "value": 14.18
+          "value": 14.65
         }
       ],
       "gdp": [
@@ -34322,11 +34344,11 @@
         },
         {
           "year": 2023,
-          "value": 12522012873.8
+          "value": 12522012876.51
         },
         {
           "year": 2024,
-          "value": 13641190683.46
+          "value": 13641190686.19
         }
       ],
       "gdp_growth": [
@@ -35704,7 +35726,7 @@
         },
         {
           "year": 2014,
-          "value": 29.04
+          "value": 29.05
         },
         {
           "year": 2018,
@@ -36896,13 +36918,13 @@
     "lng": 30.0587,
     "latest": {
       "electricity_access": 72.0,
-      "fdi_inflows": 3.79,
+      "fdi_inflows": 3.51,
       "gdp": 15111064181.97,
       "gdp_growth": 7.23,
       "inflation": 1.77,
       "internet_users": 31.7,
       "life_expectancy": 68.02,
-      "literacy_rate": 78.76,
+      "literacy_rate": 79.05,
       "population": 14256567.0,
       "unemployment": 11.33
     },
@@ -37108,7 +37130,7 @@
         },
         {
           "year": 2024,
-          "value": 3.79
+          "value": 3.51
         }
       ],
       "gdp": [
@@ -37639,8 +37661,16 @@
           "value": 80.05
         },
         {
+          "year": 2021,
+          "value": 79.41
+        },
+        {
           "year": 2022,
           "value": 78.76
+        },
+        {
+          "year": 2023,
+          "value": 79.05
         }
       ],
       "population": [
@@ -38126,7 +38156,7 @@
         },
         {
           "year": 2012,
-          "value": 229371348.44
+          "value": 229371348.2
         },
         {
           "year": 2013,
@@ -38816,11 +38846,11 @@
     "lng": -17.4734,
     "latest": {
       "electricity_access": 82.9,
-      "fdi_inflows": 10.32,
-      "gdp": 32169996051.85,
-      "gdp_growth": 6.46,
+      "fdi_inflows": 8.85,
+      "gdp": 37513090437.13,
+      "gdp_growth": 6.28,
       "inflation": 0.8,
-      "internet_users": 60.12,
+      "internet_users": 62.26,
       "life_expectancy": 68.92,
       "literacy_rate": 50.36,
       "population": 18501984.0,
@@ -38988,47 +39018,47 @@
         },
         {
           "year": 2014,
-          "value": 2.04
+          "value": 1.69
         },
         {
           "year": 2015,
-          "value": 2.3
+          "value": 1.92
         },
         {
           "year": 2016,
-          "value": 2.48
+          "value": 2.1
         },
         {
           "year": 2017,
-          "value": 2.81
+          "value": 2.38
         },
         {
           "year": 2018,
-          "value": 3.67
+          "value": 3.19
         },
         {
           "year": 2019,
-          "value": 4.55
+          "value": 3.92
         },
         {
           "year": 2020,
-          "value": 7.52
+          "value": 6.68
         },
         {
           "year": 2021,
-          "value": 9.4
+          "value": 8.29
         },
         {
           "year": 2022,
-          "value": 10.54
+          "value": 9.52
         },
         {
           "year": 2023,
-          "value": 15.6
+          "value": 13.64
         },
         {
           "year": 2024,
-          "value": 10.32
+          "value": 8.85
         }
       ],
       "gdp": [
@@ -39090,47 +39120,47 @@
         },
         {
           "year": 2014,
-          "value": 19797253440.27
+          "value": 23864376858.97
         },
         {
           "year": 2015,
-          "value": 17774766696.18
+          "value": 21310099314.04
         },
         {
           "year": 2016,
-          "value": 19040312333.19
+          "value": 22541765825.15
         },
         {
           "year": 2017,
-          "value": 20965069572.72
+          "value": 24711571853.77
         },
         {
           "year": 2018,
-          "value": 23116701556.14
+          "value": 26579757215.77
         },
         {
           "year": 2019,
-          "value": 23403995992.14
+          "value": 27166167979.16
         },
         {
           "year": 2020,
-          "value": 24530513037.75
+          "value": 27649261555.62
         },
         {
           "year": 2021,
-          "value": 27520784129.75
+          "value": 31226081406.59
         },
         {
           "year": 2022,
-          "value": 27783332222.68
+          "value": 30776271646.31
         },
         {
           "year": 2023,
-          "value": 30696331295.78
+          "value": 35107525556.62
         },
         {
           "year": 2024,
-          "value": 32169996051.85
+          "value": 37513090437.13
         }
       ],
       "gdp_growth": [
@@ -39196,43 +39226,43 @@
         },
         {
           "year": 2015,
-          "value": 6.37
+          "value": 5.31
         },
         {
           "year": 2016,
-          "value": 6.36
+          "value": 5.45
         },
         {
           "year": 2017,
-          "value": 7.41
+          "value": 7.42
         },
         {
           "year": 2018,
-          "value": 6.21
+          "value": 4.08
         },
         {
           "year": 2019,
-          "value": 4.61
-        },
-        {
-          "year": 2020,
-          "value": 1.34
-        },
-        {
-          "year": 2021,
           "value": 6.54
         },
         {
+          "year": 2020,
+          "value": 0.27
+        },
+        {
+          "year": 2021,
+          "value": 8.8
+        },
+        {
           "year": 2022,
-          "value": 3.85
+          "value": 4.51
         },
         {
           "year": 2023,
-          "value": 4.26
+          "value": 3.74
         },
         {
           "year": 2024,
-          "value": 6.46
+          "value": 6.28
         }
       ],
       "inflation": [
@@ -39436,7 +39466,7 @@
         },
         {
           "year": 2024,
-          "value": 60.12
+          "value": 62.26
         }
       ],
       "life_expectancy": [
@@ -41353,10 +41383,6 @@
           "value": 34.83
         },
         {
-          "year": 2014,
-          "value": 44.37
-        },
-        {
           "year": 2015,
           "value": 49.4
         },
@@ -41590,9 +41616,9 @@
     "lng": 45.3254,
     "latest": {
       "electricity_access": 54.4,
-      "fdi_inflows": 6.39,
-      "gdp": 11967000000.0,
-      "gdp_growth": 4.11,
+      "fdi_inflows": 6.2,
+      "gdp": 12348000000.0,
+      "gdp_growth": 4.04,
       "internet_users": 27.94,
       "life_expectancy": 58.97,
       "literacy_rate": 54.12,
@@ -41761,47 +41787,47 @@
         },
         {
           "year": 2014,
-          "value": 4.56
+          "value": 4.8
         },
         {
           "year": 2015,
-          "value": 4.93
+          "value": 5.15
         },
         {
           "year": 2016,
-          "value": 4.99
-        },
-        {
-          "year": 2017,
-          "value": 4.84
-        },
-        {
-          "year": 2018,
           "value": 5.18
         },
         {
+          "year": 2017,
+          "value": 4.86
+        },
+        {
+          "year": 2018,
+          "value": 5.19
+        },
+        {
           "year": 2019,
-          "value": 5.16
+          "value": 5.12
         },
         {
           "year": 2020,
-          "value": 6.19
+          "value": 6.13
         },
         {
           "year": 2021,
-          "value": 6.34
+          "value": 6.28
         },
         {
           "year": 2022,
-          "value": 6.23
-        },
-        {
-          "year": 2023,
           "value": 6.17
         },
         {
+          "year": 2023,
+          "value": 5.98
+        },
+        {
           "year": 2024,
-          "value": 6.39
+          "value": 6.2
         }
       ],
       "gdp": [
@@ -41859,51 +41885,51 @@
         },
         {
           "year": 2013,
-          "value": 5062881600.0
+          "value": 5063000000.0
         },
         {
           "year": 2014,
-          "value": 5728399720.0
+          "value": 5441000000.0
         },
         {
           "year": 2015,
-          "value": 6152149100.0
+          "value": 5886000000.0
         },
         {
           "year": 2016,
-          "value": 6613743070.0
+          "value": 6375000000.0
         },
         {
           "year": 2017,
-          "value": 7621501710.0
+          "value": 7585000000.0
         },
         {
           "year": 2018,
-          "value": 7873000000.0
+          "value": 7858000000.0
         },
         {
           "year": 2019,
-          "value": 8656000000.0
+          "value": 8723000000.0
         },
         {
           "year": 2020,
-          "value": 8628000000.0
+          "value": 8705000000.0
         },
         {
           "year": 2021,
-          "value": 9483000000.0
+          "value": 9570000000.0
         },
         {
           "year": 2022,
-          "value": 10203000000.0
+          "value": 10301000000.0
         },
         {
           "year": 2023,
-          "value": 10958000000.0
+          "value": 11317000000.0
         },
         {
           "year": 2024,
-          "value": 11967000000.0
+          "value": 12348000000.0
         }
       ],
       "gdp_growth": [
@@ -41961,19 +41987,19 @@
         },
         {
           "year": 2013,
-          "value": 10.96
+          "value": 10.87
         },
         {
           "year": 2014,
-          "value": 8.98
+          "value": 8.97
         },
         {
           "year": 2015,
-          "value": 10.46
+          "value": 10.45
         },
         {
           "year": 2016,
-          "value": 7.03
+          "value": 7.05
         },
         {
           "year": 2017,
@@ -41981,7 +42007,7 @@
         },
         {
           "year": 2018,
-          "value": 2.05
+          "value": 2.11
         },
         {
           "year": 2019,
@@ -41989,23 +42015,23 @@
         },
         {
           "year": 2020,
-          "value": -2.76
+          "value": -2.67
         },
         {
           "year": 2021,
-          "value": 3.45
+          "value": 3.5
         },
         {
           "year": 2022,
-          "value": 2.72
+          "value": 2.8
         },
         {
           "year": 2023,
-          "value": 4.18
+          "value": 4.17
         },
         {
           "year": 2024,
-          "value": 4.11
+          "value": 4.04
         }
       ],
       "inflation": [],
@@ -42202,10 +42228,6 @@
         }
       ],
       "literacy_rate": [
-        {
-          "year": 2019,
-          "value": 63.66
-        },
         {
           "year": 2022,
           "value": 54.12
@@ -42428,9 +42450,9 @@
     "lng": 28.1871,
     "latest": {
       "electricity_access": 90.2,
-      "fdi_inflows": 0.58,
-      "gdp": 401144998373.59,
-      "gdp_growth": 0.53,
+      "fdi_inflows": 0.55,
+      "gdp": 420338283522.99,
+      "gdp_growth": 0.46,
       "inflation": 4.36,
       "internet_users": 78.36,
       "life_expectancy": 66.31,
@@ -42616,31 +42638,31 @@
         },
         {
           "year": 2018,
-          "value": 1.37
+          "value": 1.33
         },
         {
           "year": 2019,
-          "value": 1.31
+          "value": 1.27
         },
         {
           "year": 2020,
-          "value": 0.93
+          "value": 0.89
         },
         {
           "year": 2021,
-          "value": 9.68
+          "value": 9.28
         },
         {
           "year": 2022,
-          "value": 2.27
+          "value": 2.16
         },
         {
           "year": 2023,
-          "value": 1.01
+          "value": 0.97
         },
         {
           "year": 2024,
-          "value": 0.58
+          "value": 0.55
         }
       ],
       "gdp": [
@@ -42718,31 +42740,31 @@
         },
         {
           "year": 2018,
-          "value": 405260723892.52
+          "value": 419443715462.82
         },
         {
           "year": 2019,
-          "value": 389330032224.27
+          "value": 404332900321.95
         },
         {
           "year": 2020,
-          "value": 337974655408.05
+          "value": 352423922041.93
         },
         {
           "year": 2021,
-          "value": 419986284375.37
+          "value": 438076925114.68
         },
         {
           "year": 2022,
-          "value": 407596043067.89
+          "value": 427396606627.61
         },
         {
           "year": 2023,
-          "value": 381440724491.23
+          "value": 398980959812.78
         },
         {
           "year": 2024,
-          "value": 401144998373.59
+          "value": 420338283522.99
         }
       ],
       "gdp_growth": [
@@ -42824,27 +42846,27 @@
         },
         {
           "year": 2019,
-          "value": 0.26
+          "value": 0.06
         },
         {
           "year": 2020,
-          "value": -6.17
+          "value": -6.78
         },
         {
           "year": 2021,
-          "value": 4.86
+          "value": 4.53
         },
         {
           "year": 2022,
-          "value": 2.06
+          "value": 2.19
         },
         {
           "year": 2023,
-          "value": 0.81
+          "value": 0.6
         },
         {
           "year": 2024,
-          "value": 0.53
+          "value": 0.46
         }
       ],
       "inflation": [
@@ -43193,6 +43215,10 @@
         {
           "year": 2021,
           "value": 90.0
+        },
+        {
+          "year": 2022,
+          "value": 86.84
         },
         {
           "year": 2024,
@@ -44876,13 +44902,13 @@
     "lng": 35.7382,
     "latest": {
       "electricity_access": 52.4,
-      "fdi_inflows": 2.17,
-      "gdp": 79235713444.98,
-      "gdp_growth": 5.53,
+      "fdi_inflows": 1.96,
+      "gdp": 84678219229.41,
+      "gdp_growth": 5.68,
       "inflation": 3.06,
       "internet_users": 31.16,
       "life_expectancy": 67.21,
-      "literacy_rate": 78.21,
+      "literacy_rate": 83.01,
       "population": 68560157.0,
       "unemployment": 1.56
     },
@@ -44992,71 +45018,71 @@
       "fdi_inflows": [
         {
           "year": 2000,
-          "value": 3.47
+          "value": 3.16
         },
         {
           "year": 2001,
-          "value": 4.05
+          "value": 3.69
         },
         {
           "year": 2002,
-          "value": 2.8
+          "value": 2.58
         },
         {
           "year": 2003,
-          "value": 2.09
+          "value": 1.96
         },
         {
           "year": 2004,
-          "value": 2.65
+          "value": 2.48
         },
         {
           "year": 2005,
-          "value": 5.09
+          "value": 4.73
         },
         {
           "year": 2006,
-          "value": 2.16
+          "value": 2.01
         },
         {
           "year": 2007,
-          "value": 2.66
+          "value": 2.46
         },
         {
           "year": 2008,
-          "value": 4.95
+          "value": 4.64
         },
         {
           "year": 2009,
-          "value": 3.24
+          "value": 3.06
         },
         {
           "year": 2010,
-          "value": 5.66
+          "value": 5.35
         },
         {
           "year": 2011,
-          "value": 3.55
+          "value": 3.4
         },
         {
           "year": 2012,
-          "value": 4.54
+          "value": 4.34
         },
         {
           "year": 2013,
-          "value": 4.57
+          "value": 4.47
         },
         {
           "year": 2014,
-          "value": 2.83
+          "value": 2.81
         },
         {
           "year": 2015,
-          "value": 3.18
+          "value": 3.17
         },
         {
           "year": 2016,
-          "value": 1.74
+          "value": 1.76
         },
         {
           "year": 2017,
@@ -45064,235 +45090,235 @@
         },
         {
           "year": 2018,
-          "value": 1.7
+          "value": 1.66
         },
         {
           "year": 2019,
-          "value": 1.99
+          "value": 1.93
         },
         {
           "year": 2020,
-          "value": 1.43
+          "value": 1.39
         },
         {
           "year": 2021,
-          "value": 1.68
+          "value": 1.63
         },
         {
           "year": 2022,
-          "value": 1.9
+          "value": 1.78
         },
         {
           "year": 2023,
-          "value": 2.09
+          "value": 1.96
         },
         {
           "year": 2024,
-          "value": 2.17
+          "value": 1.96
         }
       ],
       "gdp": [
         {
           "year": 2000,
-          "value": 13371767081.74
+          "value": 14662930194.81
         },
         {
           "year": 2001,
-          "value": 13563990022.36
+          "value": 14890842334.03
         },
         {
           "year": 2002,
-          "value": 14129651895.69
+          "value": 15335580651.21
         },
         {
           "year": 2003,
-          "value": 15211487708.77
+          "value": 16277690790.09
         },
         {
           "year": 2004,
-          "value": 16673062473.4
+          "value": 17867839056.43
         },
         {
           "year": 2005,
-          "value": 18395383647.5
+          "value": 19774687719.15
         },
         {
           "year": 2006,
-          "value": 18619859795.29
+          "value": 20095508287.79
         },
         {
           "year": 2007,
-          "value": 21860434823.48
+          "value": 23603331809.03
         },
         {
           "year": 2008,
-          "value": 27947821397.93
+          "value": 29824349388.07
         },
         {
           "year": 2009,
-          "value": 29400573553.61
+          "value": 31122190098.44
         },
         {
           "year": 2010,
-          "value": 32012892919.37
+          "value": 33875727195.27
         },
         {
           "year": 2011,
-          "value": 34657140096.48
+          "value": 36166843105.89
         },
         {
           "year": 2012,
-          "value": 39650394362.93
+          "value": 41492855378.18
         },
         {
           "year": 2013,
-          "value": 45648857242.32
+          "value": 46645781560.74
         },
         {
           "year": 2014,
-          "value": 49986726460.68
+          "value": 50433734617.99
         },
         {
           "year": 2015,
-          "value": 47413919817.12
+          "value": 47533330570.32
         },
         {
           "year": 2016,
-          "value": 49774409374.45
+          "value": 49184666109.25
         },
         {
           "year": 2017,
-          "value": 53274884532.79
+          "value": 53394804377.43
         },
         {
           "year": 2018,
-          "value": 57003712892.09
+          "value": 58595371368.65
         },
         {
           "year": 2019,
-          "value": 61026731925.92
+          "value": 63061063866.35
         },
         {
           "year": 2020,
-          "value": 66068737786.06
+          "value": 67836500817.73
         },
         {
           "year": 2021,
-          "value": 70655628147.9
+          "value": 73236000838.41
         },
         {
           "year": 2022,
-          "value": 75749121846.97
+          "value": 80803124183.84
         },
         {
           "year": 2023,
-          "value": 79030935638.13
+          "value": 84235746424.72
         },
         {
           "year": 2024,
-          "value": 79235713444.98
+          "value": 84678219229.41
         }
       ],
       "gdp_growth": [
         {
           "year": 2000,
-          "value": 4.52
+          "value": 4.83
         },
         {
           "year": 2001,
-          "value": 6.07
+          "value": 5.88
         },
         {
           "year": 2002,
-          "value": 7.09
+          "value": 7.22
         },
         {
           "year": 2003,
-          "value": 6.67
+          "value": 6.85
         },
         {
           "year": 2004,
-          "value": 7.5
+          "value": 7.78
         },
         {
           "year": 2005,
-          "value": 7.48
+          "value": 7.33
         },
         {
           "year": 2006,
-          "value": 6.53
+          "value": 6.69
         },
         {
           "year": 2007,
-          "value": 6.77
+          "value": 7.1
         },
         {
           "year": 2008,
-          "value": 5.69
+          "value": 5.53
         },
         {
           "year": 2009,
-          "value": 5.27
+          "value": 5.39
         },
         {
           "year": 2010,
-          "value": 6.34
+          "value": 6.33
         },
         {
           "year": 2011,
-          "value": 7.67
+          "value": 7.88
         },
         {
           "year": 2012,
-          "value": 4.5
+          "value": 5.18
         },
         {
           "year": 2013,
-          "value": 6.78
+          "value": 6.71
         },
         {
           "year": 2014,
-          "value": 6.73
+          "value": 6.72
         },
         {
           "year": 2015,
-          "value": 6.16
+          "value": 6.17
         },
         {
           "year": 2016,
-          "value": 6.87
+          "value": 6.82
         },
         {
           "year": 2017,
-          "value": 6.73
+          "value": 6.29
         },
         {
           "year": 2018,
-          "value": 5.5
+          "value": 6.67
         },
         {
           "year": 2019,
-          "value": 5.8
+          "value": 6.47
         },
         {
           "year": 2020,
-          "value": 1.99
+          "value": 3.59
         },
         {
           "year": 2021,
-          "value": 4.32
+          "value": 4.88
         },
         {
           "year": 2022,
-          "value": 4.57
+          "value": 4.62
         },
         {
           "year": 2023,
-          "value": 5.07
+          "value": 5.3
         },
         {
           "year": 2024,
-          "value": 5.53
+          "value": 5.68
         }
       ],
       "inflation": [
@@ -45612,7 +45638,7 @@
         },
         {
           "year": 2014,
-          "value": 79.89
+          "value": 79.9
         },
         {
           "year": 2015,
@@ -45620,11 +45646,11 @@
         },
         {
           "year": 2020,
-          "value": 82.24
+          "value": 82.21
         },
         {
           "year": 2022,
-          "value": 78.21
+          "value": 83.01
         }
       ],
       "population": [
@@ -45850,7 +45876,7 @@
       "inflation": 2.86,
       "internet_users": 39.48,
       "life_expectancy": 62.94,
-      "literacy_rate": 72.6,
+      "literacy_rate": 70.99,
       "population": 8406558.0,
       "unemployment": 1.95
     },
@@ -46596,7 +46622,7 @@
         },
         {
           "year": 2017,
-          "value": 60.95
+          "value": 60.99
         },
         {
           "year": 2019,
@@ -46604,7 +46630,7 @@
         },
         {
           "year": 2022,
-          "value": 72.6
+          "value": 70.99
         }
       ],
       "population": [
@@ -46825,7 +46851,7 @@
     "latest": {
       "electricity_access": 100.0,
       "fdi_inflows": 1.47,
-      "gdp": 51412122479.85,
+      "gdp": 51441760929.38,
       "gdp_growth": 1.61,
       "inflation": 7.21,
       "internet_users": 76.5,
@@ -47134,11 +47160,11 @@
         },
         {
           "year": 2023,
-          "value": 48205328303.34
+          "value": 48224580326.81
         },
         {
           "year": 2024,
-          "value": 51412122479.85
+          "value": 51441760929.38
         }
       ],
       "gdp_growth": [
@@ -47810,7 +47836,7 @@
       "inflation": 3.32,
       "internet_users": 8.95,
       "life_expectancy": 68.49,
-      "literacy_rate": 77.04,
+      "literacy_rate": 74.29,
       "population": 50015092.0,
       "unemployment": 2.74
     },
@@ -48552,7 +48578,11 @@
         },
         {
           "year": 2016,
-          "value": 69.1
+          "value": 76.1
+        },
+        {
+          "year": 2019,
+          "value": 72.43
         },
         {
           "year": 2021,
@@ -48564,7 +48594,7 @@
         },
         {
           "year": 2024,
-          "value": 77.04
+          "value": 74.29
         }
       ],
       "population": [
@@ -48788,7 +48818,7 @@
       "gdp": 25303185342.25,
       "gdp_growth": 3.82,
       "inflation": 14.99,
-      "internet_users": 17.1,
+      "internet_users": 25.2,
       "life_expectancy": 66.53,
       "literacy_rate": 71.77,
       "population": 21314956.0,
@@ -49383,28 +49413,8 @@
           "value": 14.3
         },
         {
-          "year": 2019,
-          "value": 14.47
-        },
-        {
-          "year": 2020,
-          "value": 14.65
-        },
-        {
-          "year": 2021,
-          "value": 14.82
-        },
-        {
           "year": 2022,
-          "value": 15.0
-        },
-        {
-          "year": 2023,
-          "value": 16.45
-        },
-        {
-          "year": 2024,
-          "value": 17.1
+          "value": 25.2
         }
       ],
       "life_expectancy": [
@@ -49521,18 +49531,6 @@
         {
           "year": 2018,
           "value": 71.13
-        },
-        {
-          "year": 2020,
-          "value": 81.75
-        },
-        {
-          "year": 2021,
-          "value": 79.95
-        },
-        {
-          "year": 2022,
-          "value": 79.98
         },
         {
           "year": 2024,
@@ -49757,8 +49755,8 @@
     "latest": {
       "electricity_access": 62.0,
       "fdi_inflows": 1.12,
-      "gdp": 41521975830.24,
-      "gdp_growth": 1.68,
+      "gdp": 41539412071.78,
+      "gdp_growth": 1.74,
       "inflation": 104.71,
       "internet_users": 41.64,
       "life_expectancy": 63.06,
@@ -50070,7 +50068,7 @@
         },
         {
           "year": 2024,
-          "value": 41521975830.24
+          "value": 41539412071.78
         }
       ],
       "gdp_growth": [
@@ -50172,7 +50170,7 @@
         },
         {
           "year": 2024,
-          "value": 1.68
+          "value": 1.74
         }
       ],
       "inflation": [
