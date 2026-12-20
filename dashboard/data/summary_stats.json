@@ -13,21 +13,21 @@
     "name": "GDP Growth (annual %)",
     "category": "Economy",
     "unit": "%",
-    "avg": null,
-    "min": null,
-    "max": null,
-    "median": null,
-    "countries": 0
+    "avg": 3.72,
+    "min": -13.96,
+    "max": 8.68,
+    "median": 4.2,
+    "countries": 54
   },
   "population": {
     "name": "Population",
     "category": "Demographics",
     "unit": "count",
-    "avg": null,
-    "min": null,
-    "max": null,
-    "median": null,
-    "countries": 0
+    "avg": 28003645.91,
+    "min": 121354.0,
+    "max": 232679478.0,
+    "median": 14608754.5,
+    "countries": 54
   },
   "inflation": {
     "name": "Inflation (CPI, annual %)",
@@ -43,11 +43,11 @@
     "name": "Unemployment (% of labor force)",
     "category": "Labor",
     "unit": "%",
-    "avg": null,
-    "min": null,
-    "max": null,
-    "median": null,
-    "countries": 0
+    "avg": 8.95,
+    "min": 0.38,
+    "max": 34.64,
+    "median": 5.95,
+    "countries": 53
   },
   "life_expectancy": {
     "name": "Life Expectancy at Birth",
@@ -63,21 +63,21 @@
     "name": "Internet Users (% of population)",
     "category": "Technology",
     "unit": "%",
-    "avg": null,
-    "min": null,
-    "max": null,
-    "median": null,
-    "countries": 0
+    "avg": 43.46,
+    "min": 6.67,
+    "max": 91.18,
+    "median": 40.09,
+    "countries": 54
   },
   "electricity_access": {
     "name": "Access to Electricity (%)",
     "category": "Infrastructure",
     "unit": "%",
-    "avg": null,
-    "min": null,
-    "max": null,
-    "median": null,
-    "countries": 0
+    "avg": 61.89,
+    "min": 5.4,
+    "max": 100.0,
+    "median": 60.85,
+    "countries": 54
   },
   "literacy_rate": {
     "name": "Literacy Rate (adult %)",
@@ -93,15 +93,15 @@
     "name": "FDI Inflows (% of GDP)",
     "category": "Investment",
     "unit": "%",
-    "avg": null,
-    "min": null,
-    "max": null,
-    "median": null,
-    "countries": 0
+    "avg": 4.06,
+    "min": -1.08,
+    "max": 36.79,
+    "median": 1.99,
+    "countries": 54
   },
   "_africa_totals": {
     "total_gdp": 2972347820817.0,
-    "total_population": 0,
+    "total_population": 1512196879.0,
     "countries_tracked": 54,
     "indicators_tracked": 10
   }
